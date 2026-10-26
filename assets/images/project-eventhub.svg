@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="eventBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#ef4444" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#eventBg)" rx="12" />
+
+  <!-- Top App Bar -->
+  <rect x="30" y="30" width="740" height="48" rx="8" fill="#1e293b" />
+  <circle cx="55" cy="54" r="5" fill="#ef4444" />
+  <circle cx="72" cy="54" r="5" fill="#f59e0b" />
+  <circle cx="89" cy="54" r="5" fill="#10b981" />
+  <text x="120" y="59" fill="#38bdf8" font-family="'Plus Jakarta Sans', sans-serif" font-weight="bold" font-size="14">EVENTHUB // UCE Central Portal</text>
+  <rect x="580" y="42" width="170" height="24" rx="12" fill="#0f172a" stroke="#334155" />
+  <text x="665" y="58" fill="#10b981" font-family="'JetBrains Mono', monospace" font-size="11" text-anchor="middle">ROLE: ORGANIZER [RBAC]</text>
+
+  <!-- Left Side: Live Scoreboard -->
+  <rect x="30" y="95" width="460" height="320" rx="8" fill="#0f172a" stroke="#1e293b" />
+  <text x="50" y="130" fill="#f8fafc" font-family="'Plus Jakarta Sans', sans-serif" font-weight="bold" font-size="15">Live Technical Symposium Standings</text>
+  <text x="50" y="150" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="11">REAL-TIME SCOREBOARD // POSTGRESQL SYNC</text>
+
+  <!-- Row 1 -->
+  <rect x="50" y="170" width="420" height="42" rx="6" fill="#1e293b" />
+  <circle cx="75" cy="191" r="12" fill="url(#goldGrad)" />
+  <text x="75" y="196" fill="#fff" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="bold" text-anchor="middle">1</text>
+  <text x="105" y="196" fill="#f8fafc" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="600">Team CyberKnights (UCE Thodupuzha)</text>
+  <text x="440" y="196" fill="#10b981" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="bold" text-anchor="end">1,480 pts</text>
+
+  <!-- Row 2 -->
+  <rect x="50" y="222" width="420" height="42" rx="6" fill="#131e33" />
+  <circle cx="75" cy="243" r="12" fill="#334155" />
+  <text x="75" y="248" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="bold" text-anchor="middle">2</text>
+  <text x="105" y="248" fill="#e2e8f0" font-family="'Plus Jakarta Sans', sans-serif" font-size="13">Team KernelPanic</text>
+  <text x="440" y="248" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="bold" text-anchor="end">1,240 pts</text>
+
+  <!-- Row 3 -->
+  <rect x="50" y="274" width="420" height="42" rx="6" fill="#131e33" />
+  <circle cx="75" cy="295" r="12" fill="#334155" />
+  <text x="75" y="300" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="bold" text-anchor="middle">3</text>
+  <text x="105" y="300" fill="#e2e8f0" font-family="'Plus Jakarta Sans', sans-serif" font-size="13">Team ByteForce</text>
+  <text x="440" y="300" fill="#a855f7" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="bold" text-anchor="end">1,110 pts</text>
+
+  <!-- Mini notification -->
+  <rect x="50" y="335" width="420" height="60" rx="6" fill="#091424" stroke="#0284c7" stroke-dasharray="4 4" />
+  <text x="70" y="360" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="12">✓ Verified Registration Gate: 284 active participants</text>
+  <text x="70" y="380" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="11">Encrypted Sessions | Unique Passcode Check-In</text>
+
+  <!-- Right Side: Organizer Quick Hub -->
+  <rect x="510" y="95" width="260" height="320" rx="8" fill="#0f172a" stroke="#1e293b" />
+  <text x="530" y="130" fill="#f8fafc" font-family="'Plus Jakarta Sans', sans-serif" font-weight="bold" font-size="14">Admin Security Controls</text>
+
+  <!-- Metrics box 1 -->
+  <rect x="530" y="150" width="220" height="65" rx="6" fill="#1e293b" />
+  <text x="545" y="175" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="11">ACTIVE WORKSHOPS</text>
+  <text x="545" y="202" fill="url(#emeraldGrad)" font-family="'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="bold">12 Active</text>
+
+  <!-- Metrics box 2 -->
+  <rect x="530" y="230" width="220" height="65" rx="6" fill="#1e293b" />
+  <text x="545" y="255" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="11">DB ENCRYPTION</text>
+  <text x="545" y="282" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="18" font-weight="bold">Argon2 / SSL</text>
+
+  <!-- Button simulated -->
+  <rect x="530" y="315" width="220" height="42" rx="6" fill="url(#emeraldGrad)" />
+  <text x="640" y="341" fill="#04121e" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="bold" text-anchor="middle">+ Deploy New Event</text>
+</svg>

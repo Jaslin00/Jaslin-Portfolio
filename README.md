@@ -1,97 +1,34 @@
-# Jaslin Varghese - Software Developer & Cyber Security Engineer Portfolio
+# Jaslin Varghese — Scroll-Animated Portfolio
 
-A modern, high-performance, and professionally arranged personal portfolio for **Jaslin Varghese** (Computer Science & Cyber Security Engineer).
+Interactive multi-page portfolio website for **Jaslin Varghese** (Computer Science & Cyber Security Graduate, Malappuram, Kerala), featuring an opening editorial cover page, a 240-frame scroll-driven HTML5 Canvas landing page, a dedicated Projects archive, and individual project case-study pages with real application screenshots.
 
----
+## Project Structure
 
-## ⚡ Key Highlights & Features
+- `index.html` — Opening crimson-and-black editorial cover gate (`#cover-gate` with `#cover-canvas`, `PORTFOLIO` typography, and `cover-portrait.jpg`) followed by the scroll-animated landing page (`<canvas id="stage">` driving 240 `1920×1080` JPG frames smoothly from top to `.site-footer`).
+- `projects.html` — Dedicated Projects & Security Labs page with interactive category filters (`All Work`, `AI & ML`, `Full Stack`, `Cyber Security`), 3 linked case-study cards, Education & Credentials, and low-opacity orange-red radial glows.
+- `projects/`
+  - `case-study.css` — Shared stylesheet for all individual case-study pages.
+  - `bug-triaging.html` — **AI-Powered Bug Triaging System** (`Python`, `FastAPI`, `DistilBERT`, `PyTorch`, `PostgreSQL`, `WebSockets`, `GitHub API`) with real captures (`issue-assignment.png`, `triage-dialog.png`, `sprint-board.png`) and repo link `https://github.com/Jaslin00/Bug-Triage-Project.git`.
+  - `eventhub.html` — **EventHub — College Event Management System** (`Python`, `HTML`, `CSS`, `JavaScript`, `PostgreSQL`) with real captures (`eventhub-admin.png`, `eventhub-student-activities.png`) and repo link `https://github.com/Jaslin00/College-Event-Management-System.git`.
+  - `security-labs.html` — **Recon, Phishing & Audit Labs** (Elevate Labs internship using `Nmap`, `Wireshark`, phishing awareness simulations, steganography, and `Hydra`).
+- `assets/` — Cover portrait (`cover-portrait.jpg`), project cover visuals (`bug-triage-cover.jpg`, `eventhub-cover.jpg`, `security-labs-cover.jpg`), and real application UI screenshots (`issue-assignment.png`, `triage-dialog.png`, `sprint-board.png`, `eventhub-admin.png`, `eventhub-student-activities.png`).
+- `frames/` — 240 sequential `1920×1080` JPG frames (`ezgif-frame-001.jpg` through `ezgif-frame-240.jpg`).
 
-- **Modern Minimalist Tech Aesthetic**:
-  - Clean, deep slate layout inspired by modern developer ecosystems (Vercel, Linear, Stripe).
-  - Subtle ambient mesh lighting, crisp typography (`Plus Jakarta Sans` & `Inter`), and glassmorphism cards.
-  - Well-arranged structure with clear visual hierarchy, ample breathing room, and responsive grid layouts.
-- **Comprehensive Resume Showcase**:
-  - **About & Engineering Pillars**: Highlights defensive security, modern backend engineering, and applied AI/NLP.
-  - **Categorized & Filterable Skills**: Interactive domain filters for Cyber Security, Languages & Web, Backend/AI Stack, and Core CS/Tools.
-  - **Featured Projects**:
-    - *AI-Powered Bug Triaging System* (Python, FastAPI, DistilBERT, PyTorch, PostgreSQL, WebSockets, GitHub API)
-    - *EventHub — College Event Management System* (Python, PostgreSQL, RBAC Security, JavaScript)
-    - *Network Recon & Threat Audit Lab* (Wireshark, Nmap, Hydra, Autopsy, Steganography)
-    - Interactive **"Architecture Specs" modal** with copyable local run commands.
-  - **Work Experience & Campus Leadership Timeline**:
-    - Cyber Security Intern @ Elevate Labs
-    - Flutter Developer Intern @ METALOOP
-    - Campus Co-Lead @ MuLearn (University College of Engineering)
-  - **Verified Certifications & Education**:
-    - Mastercard Cybersecurity Simulation (Forage)
-    - Introduction to Critical Infrastructure Protection (OPSWAT)
-    - TCS iON Career Edge — Young Professional
-    - B.Tech in CSE (Cyber Security) @ UCE Thodupuzha (2022–2026)
-- **Direct Actions & Contact**:
-  - Instant PDF Resume download directly from the navbar, hero, and about sections.
-  - One-click copy for email (`jaslinvp2004@gmail.com`) and phone (`+91 96059 83265`) with animated toast feedback.
-  - Direct message form with pre-filled mail handler.
-  - Responsive mobile navigation and smooth scrollspy.
+## Key Highlights
 
----
+- **Unified Laptop & Mobile Layout**: Fluid `clamp()` scaling preserves the exact multi-column, orbital, and cover compositions across both desktop and mobile viewports.
+- **Smooth Scroll Engine**: Progressive keyframe-priority preloading, async `img.decode()`, delta-time exponential damping (`1 - Math.exp(-9.5 * dt)`), sub-frame crossfade blending, and scroll progress bounded to `.site-footer`.
+- **Contact Form Note**: `#grow-form` currently validates and confirms locally on the client side; connect a static form endpoint (e.g. FormSubmit, Web3Forms, or Formspree) or backend before going live to receive email inquiries.
 
-## 📂 Project Structure
+## Running Locally
 
-```
-Portfolio/
-├── index.html                 # Main single-page portfolio layout
-├── Jaslin_Varghese_Resume.pdf # Official downloadable PDF resume
-├── README.md                  # Documentation & deployment guide
-└── assets/
-    ├── css/
-    │   └── style.css          # Clean modern tech styles, cards, and responsive layout
-    ├── js/
-    │   └── main.js            # Filter tabs, toast notifications, architecture modal
-    └── images/
-        ├── profile.jpg        # Studio cropped professional portrait of Jaslin
-        ├── project-bugtriage.svg  # AI Bug Triaging visual architecture preview
-        ├── project-eventhub.svg   # EventHub portal scoreboard preview
-        └── project-recon.svg      # Network Recon & Threat Lab visual
+From the project root directory (`E:\Jez\New Port`):
+
+```powershell
+python -m http.server 8080 --bind 127.0.0.1
 ```
 
----
-
-## 🚀 How to Run Locally
-
-You can view the portfolio in two simple ways:
-
-### Option 1: Direct File Open
-Simply double-click `index.html` in your file explorer to open it immediately in Google Chrome, Microsoft Edge, or Firefox.
-
-### Option 2: Local HTTP Server
-Run with Python or Node:
-
-```bash
-# Using Python
-python -m http.server 8080
-
-# Then open in browser:
-http://localhost:8080
-```
-
----
-
-## 🌐 Deploy to GitHub Pages (Free & Instant)
-
-Since this portfolio is built with zero-build pure modern web standards:
-
-1. Create a repository on your GitHub account named `Jaslin00.github.io` (or `portfolio`).
-2. Push this folder's contents to the `main` branch:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit of cyber security portfolio"
-   git branch -M main
-   git remote add origin https://github.com/Jaslin00/Jaslin00.github.io.git
-   git push -u origin main
-   ```
-3. Your site will immediately be live at: **`https://Jaslin00.github.io`**!
-
----
-
-*Designed & Built for Jaslin Varghese • 2026*
+Open:
+- Landing Page & Cover: `http://localhost:8080`
+- Projects Archive: `http://localhost:8080/projects.html`
+- Case Studies: `http://localhost:8080/projects/bug-triaging.html`, `http://localhost:8080/projects/eventhub.html`, `http://localhost:8080/projects/security-labs.html`

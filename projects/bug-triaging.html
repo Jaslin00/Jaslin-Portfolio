@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI-Powered Bug Triaging System — Jaslin Varghese</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="case-study.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">Jaslin Varghese</a>
+      <nav class="nav-group" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="../index.html#home">Home</a></li>
+          <li><a href="../index.html#about">About</a></li>
+          <li><a href="../projects.html" class="is-active" aria-current="page">Projects</a></li>
+        </ul>
+        <a href="../index.html#contact" class="pill-btn pill-btn--light">
+          <span>Get in touch</span>
+          <span class="pill-btn__icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+              <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="case-hero">
+      <div class="container">
+        <a href="../projects.html" class="back-link">← Back to all projects</a>
+
+        <div class="case-hero__top" data-reveal>
+          <div class="eyebrow-pill">
+            <span class="eyebrow-pill__dot" aria-hidden="true"></span>
+            <span>Case Study #01 · AI &amp; NLP Developer Tools</span>
+          </div>
+        </div>
+
+        <div class="case-title-row">
+          <h1 class="case-title" data-reveal>
+            AI-Powered Bug<br />
+            <em>Triaging</em> System.
+          </h1>
+          <div class="case-lead-wrap" data-reveal data-delay="1">
+            <p class="case-lead">
+              Automated GitHub issue ingestion, Zero-Shot DistilBERT severity classification, and real-time developer workload assignment built with FastAPI, PyTorch, PostgreSQL, and WebSockets.
+            </p>
+            <div class="case-actions">
+              <a href="https://github.com/Jaslin00/Bug-Triage-Project.git" target="_blank" rel="noopener noreferrer" class="pill-btn pill-btn--accent">
+                <span>View Repository</span>
+                <span class="pill-btn__icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                    <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+              </a>
+              <a href="../projects.html" class="pill-btn pill-btn--outline">All Projects</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="meta-strip" data-reveal data-delay="2">
+          <div class="meta-item">
+            <span class="meta-label">#01 Focus</span>
+            <span class="meta-value">Zero-Shot NLP &amp; Automated Routing</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">#02 ML Engine</span>
+            <span class="meta-value">DistilBERT Transformer · PyTorch</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">#03 Backend &amp; Realtime</span>
+            <span class="meta-value">Python · FastAPI · PostgreSQL · WebSockets</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-label">#04 Source Code</span>
+            <span class="meta-value">github.com/Jaslin00/Bug-Triage-Project</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Real Application Screenshots Gallery -->
+    <section class="gallery-section" aria-label="Application screenshots">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <p class="section-eyebrow">Real Application Captures</p>
+            <h2 class="section-title">From Live Ingestion to Developer Sprint Board</h2>
+          </div>
+          <p class="section-hint">Click any screenshot to open full resolution</p>
+        </div>
+
+        <figure class="shot-card" data-reveal>
+          <a href="../assets/issue-assignment.png" target="_blank" rel="noopener noreferrer" class="shot-link">
+            <img src="../assets/issue-assignment.png" alt="Admin Portal Issue Assignment view showing Unassigned Issues with severity labels beside Active Assignments and developer workload bars" />
+          </a>
+          <figcaption class="shot-caption">
+            <strong>01 · Admin Portal — Issue Assignment &amp; Workload Balancing</strong>
+            <span>Displays unassigned issues with predicted severity labels alongside active team assignments and per-developer load indicators.</span>
+          </figcaption>
+        </figure>
+
+        <div class="shots-grid">
+          <figure class="shot-card" data-reveal data-delay="1">
+            <a href="../assets/triage-dialog.png" target="_blank" rel="noopener noreferrer" class="shot-link">
+              <img src="../assets/triage-dialog.png" alt="Triage GitHub Issues dialog with repository URL, optional GitHub token, and issue count configuration" />
+            </a>
+            <figcaption class="shot-caption">
+              <strong>02 · Live GitHub Triage Trigger</strong>
+              <span>Administrators specify a public or private GitHub repository URL and batch size to trigger AI fetching and classification.</span>
+            </figcaption>
+          </figure>
+
+          <figure class="shot-card" data-reveal data-delay="2">
+            <a href="../assets/sprint-board.png" target="_blank" rel="noopener noreferrer" class="shot-link">
+              <img src="../assets/sprint-board.png" alt="GitDash developer dashboard showing KPI summary, To Do, Doing, Review, Done sprint board, and AI Triage assignment notifications" />
+            </a>
+            <figcaption class="shot-caption">
+              <strong>03 · GitDash Developer Sprint Board &amp; Alerts</strong>
+              <span>Developers track assigned issues across To Do, Doing, Review, and Done columns with instant WebSocket assignment notifications.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architecture & Implementation Deep Dive -->
+    <section class="deep-dive">
+      <div class="container deep-layout">
+        <div data-reveal>
+          <p class="section-eyebrow">System Architecture</p>
+          <h2 class="section-title">How Automated<br />Issue Triaging<br />Works.</h2>
+        </div>
+
+        <div class="deep-list" data-reveal data-delay="1">
+          <div class="deep-row">
+            <span class="deep-num">01</span>
+            <h3 class="deep-label">Problem</h3>
+            <p class="deep-text">Engineering teams spend significant manual effort reading incoming GitHub issues, estimating bug severity, and matching tickets to developers with the right expertise and bandwidth.</p>
+          </div>
+          <div class="deep-row">
+            <span class="deep-num">02</span>
+            <h3 class="deep-label">Approach &amp; NLP</h3>
+            <ul class="deep-bullets">
+              <li>Fetches live issues directly from target GitHub repositories via the GitHub REST API.</li>
+              <li>Classifies bug category and severity using a Zero-Shot NLP pipeline powered by DistilBERT and PyTorch.</li>
+              <li>Matches each issue to the best-fit developer by scoring skills, past experience, and current workload percentage.</li>
+            </ul>
+          </div>
+          <div class="deep-row">
+            <span class="deep-num">03</span>
+            <h3 class="deep-label">Key Features</h3>
+            <ul class="deep-bullets">
+              <li>Admin Issue Assignment portal with priority filtering, search, and live developer capacity bars.</li>
+              <li>Developer sprint workspace (GitDash) with Kanban columns (To Do, Doing, Review, Done) and completion metrics.</li>
+              <li>Real-time WebSocket notifications pushed to developers as soon as AI triage assigns a new issue.</li>
+            </ul>
+          </div>
+          <div class="deep-row">
+            <span class="deep-num">04</span>
+            <h3 class="deep-label">Tech Stack</h3>
+            <ul class="stack-tags">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>DistilBERT</li>
+              <li>PyTorch</li>
+              <li>PostgreSQL</li>
+              <li>WebSockets</li>
+              <li>GitHub API</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <nav class="case-nav" aria-label="Project navigation">
+      <div class="container case-nav__inner">
+        <a href="../projects.html" class="case-nav__link">
+          <span class="case-nav__dir">← Archive</span>
+          <span class="case-nav__name">All Projects</span>
+        </a>
+        <a href="eventhub.html" class="case-nav__link case-nav__link--right">
+          <span class="case-nav__dir">Next Project →</span>
+          <span class="case-nav__name">EventHub — Event Management</span>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <a href="../index.html" class="brand">Jaslin Varghese</a>
+        <span class="footer-copy">© 2026 Jaslin Varghese · Malappuram, Kerala.</span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="../index.html#home">Home</a></li>
+        <li><a href="../index.html#about">About</a></li>
+        <li><a href="../projects.html">Projects</a></li>
+        <li><a href="../index.html#workflow">Experience</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+        <li><a href="#top">Back to top ↑</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script>
+    const revealEls = document.querySelectorAll("[data-reveal]");
+    if ("IntersectionObserver" in window) {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          for (const entry of entries) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          }
+        },
+        { threshold: 0.06, rootMargin: "0px 0px -24px 0px" }
+      );
+      revealEls.forEach((el) => observer.observe(el));
+    } else {
+      revealEls.forEach((el) => el.classList.add("is-visible"));
+    }
+  </script>
+</body>
+</html>

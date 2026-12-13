@@ -1,932 +1,2359 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jaslin Varghese | Software Developer &amp; Cyber Security Engineer</title>
-  <meta name="description" content="Portfolio of Jaslin Varghese - Computer Science &amp; Cyber Security Graduate, Backend Developer, and Threat Analysis Specialist.">
-  <meta name="keywords" content="Jaslin Varghese, Software Developer, Cyber Security, Portfolio, Python, FastAPI, Network Security, UCE Thodupuzha, Kerala">
-  <meta name="author" content="Jaslin Varghese">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jaslin Varghese — Computer Science &amp; Cyber Security</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@0;1&family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    if (!window.location.hash) {
+      document.documentElement.classList.add("cover-locked");
+    }
+  </script>
+  <style>
+    :root {
+      --accent: #ff551a;
+      --text: #ffffff;
+      --text-soft: rgba(255, 255, 255, 0.78);
+      --text-muted: rgba(255, 255, 255, 0.54);
+      --line: rgba(255, 255, 255, 0.12);
+      --container: 100%;
+    }
 
-  <!-- Open Graph -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Jaslin Varghese | Software Developer &amp; Cyber Security Engineer">
-  <meta property="og:description" content="Explore my software engineering projects, cybersecurity experience, and technical leadership.">
-  <meta property="og:image" content="assets/images/profile.jpg">
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/jpeg" href="assets/images/profile.jpg">
+    html {
+      background: #080105;
+      color: var(--text);
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      scroll-behavior: smooth;
+      overscroll-behavior: none;
+    }
 
-  <!-- Google Fonts & Font Awesome Icons -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  
-  <!-- Stylesheet -->
-  <link rel="stylesheet" href="assets/css/style.css">
+    body {
+      background: transparent;
+      color: var(--text);
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Fixed full-bleed 240-frame scroll animation canvas */
+    #stage {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      display: block;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    /* All sections sit transparently directly on top of the scroll animation */
+    .page {
+      position: relative;
+      z-index: 2;
+      background: transparent;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 clamp(12px, 2vw, 32px);
+    }
+
+    /* Top Navigation */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      padding: clamp(14px, 2.2vw, 26px) 0;
+      background: transparent;
+      transition: padding 0.3s ease;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: clamp(10px, 2vw, 24px);
+    }
+
+    .brand {
+      font-size: clamp(0.88rem, 1.5vw, 1.15rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      text-decoration: none;
+      text-shadow: 0 2px 18px rgba(0, 0, 0, 0.65);
+      white-space: nowrap;
+    }
+
+    .nav-group {
+      display: flex;
+      align-items: center;
+      gap: clamp(10px, 2.5vw, 34px);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: clamp(10px, 2.2vw, 30px);
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: clamp(0.72rem, 1.2vw, 0.9rem);
+      font-weight: 500;
+      color: var(--text-soft);
+      text-decoration: none;
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.7);
+      transition: color 0.25s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--text);
+    }
+
+    .pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: clamp(8px, 1.2vw, 12px);
+      padding: clamp(4px, 0.7vw, 6px) clamp(4px, 0.7vw, 6px) clamp(4px, 0.7vw, 6px) clamp(12px, 1.8vw, 18px);
+      border-radius: 999px;
+      font-size: clamp(0.72rem, 1.1vw, 0.88rem);
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+      white-space: nowrap;
+      cursor: pointer;
+      border: none;
+    }
+
+    .pill-btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .pill-btn--light {
+      background: #ffffff;
+      color: #111111;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .pill-btn--accent {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 10px 30px rgba(255, 85, 26, 0.32);
+    }
+
+    .pill-btn__icon {
+      width: clamp(24px, 2.6vw, 32px);
+      height: clamp(24px, 2.6vw, 32px);
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .pill-btn:hover .pill-btn__icon {
+      transform: translateX(2px);
+    }
+
+    .pill-btn--light .pill-btn__icon {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .pill-btn--accent .pill-btn__icon {
+      background: #ffffff;
+      color: var(--accent);
+    }
+
+    /* Section 1: Hero */
+    .hero {
+      min-height: calc(105vh - 84px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: clamp(36px, 7vh, 84px) 0 clamp(44px, 6vh, 72px);
+      background: transparent;
+    }
+
+    .hero-main {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      align-items: end;
+      gap: clamp(14px, 5vw, 96px);
+      margin-top: clamp(20px, 6vh, 64px);
+    }
+
+    .hero-left {
+      max-width: 540px;
+    }
+
+    .hero-eyebrow {
+      font-size: clamp(0.76rem, 1.4vw, 1.25rem);
+      font-weight: 500;
+      color: var(--text-soft);
+      margin-bottom: clamp(8px, 1.5vw, 14px);
+      text-shadow: 0 2px 18px rgba(0, 0, 0, 0.7);
+    }
+
+    .hero-title {
+      font-size: clamp(2rem, 6.8vw, 6.1rem);
+      font-weight: 700;
+      line-height: 0.96;
+      letter-spacing: -0.04em;
+      color: var(--text);
+      text-shadow: 0 6px 34px rgba(0, 0, 0, 0.6);
+    }
+
+    .hero-right {
+      max-width: 340px;
+      justify-self: end;
+      padding-bottom: 8px;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(0.92rem, 2.2vw, 1.85rem);
+      font-weight: 600;
+      line-height: 1.18;
+      letter-spacing: -0.025em;
+      color: var(--text);
+      margin-bottom: clamp(8px, 1.5vw, 14px);
+      text-shadow: 0 4px 22px rgba(0, 0, 0, 0.72);
+    }
+
+    .hero-copy {
+      font-size: clamp(0.68rem, 1.1vw, 0.94rem);
+      line-height: 1.5;
+      color: var(--text-soft);
+      text-shadow: 0 2px 16px rgba(0, 0, 0, 0.78);
+    }
+
+    /* 4-column numbered disciplines at bottom of Hero */
+    .hero-services {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: clamp(8px, 2.2vw, 28px);
+      margin-top: clamp(44px, 12vh, 130px);
+      padding-top: 20px;
+    }
+
+    .service-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .service-num {
+      font-size: clamp(0.66rem, 1vw, 0.85rem);
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 0.02em;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.65);
+    }
+
+    .service-name {
+      font-size: clamp(0.68rem, 1.15vw, 0.96rem);
+      font-weight: 500;
+      color: var(--text);
+      text-shadow: 0 2px 16px rgba(0, 0, 0, 0.75);
+    }
+
+    /* Section 2: Trusted Brands Strip */
+    .brands-section {
+      padding: clamp(36px, 8vh, 96px) 0;
+      background: transparent;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brands-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: clamp(12px, 3vw, 32px);
+    }
+
+    .brands-label {
+      font-size: clamp(0.64rem, 1vw, 0.84rem);
+      line-height: 1.4;
+      color: var(--text-muted);
+      max-width: clamp(92px, 16vw, 175px);
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.75);
+      flex-shrink: 0;
+    }
+
+    .brands-logos {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      align-items: center;
+      gap: clamp(8px, 2.5vw, 36px);
+    }
+
+    .brand-logo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(4px, 1vw, 10px);
+      font-size: clamp(0.64rem, 1.25vw, 1.05rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      opacity: 0.92;
+      text-shadow: 0 2px 16px rgba(0, 0, 0, 0.7);
+      white-space: nowrap;
+    }
+
+    .brand-logo svg {
+      width: clamp(13px, 1.8vw, 22px);
+      height: clamp(13px, 1.8vw, 22px);
+      flex-shrink: 0;
+    }
+
+    /* Section 3: Behind the Designs + Showcase Cards */
+    .designs-section {
+      padding: clamp(56px, 12vh, 148px) 0 clamp(64px, 13vh, 150px);
+      background: transparent;
+    }
+
+    .designs-header {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: clamp(16px, 5vw, 84px);
+      align-items: start;
+      margin-bottom: clamp(28px, 7vh, 80px);
+    }
+
+    .designs-eyebrow {
+      font-size: clamp(0.74rem, 1.2vw, 1rem);
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: clamp(8px, 1.6vw, 16px);
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.65);
+    }
+
+    .designs-title {
+      font-size: clamp(1.35rem, 4.1vw, 3.6rem);
+      font-weight: 700;
+      line-height: 1.06;
+      letter-spacing: -0.035em;
+      color: var(--text);
+      text-shadow: 0 4px 28px rgba(0, 0, 0, 0.72);
+    }
+
+    .designs-right {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: clamp(14px, 3vw, 34px);
+      padding-top: 4px;
+      max-width: 560px;
+      justify-self: end;
+      width: 100%;
+    }
+
+    .designs-lead {
+      font-size: clamp(0.76rem, 1.75vw, 1.45rem);
+      font-weight: 500;
+      line-height: 1.42;
+      letter-spacing: -0.015em;
+      color: var(--text);
+      text-shadow: 0 3px 20px rgba(0, 0, 0, 0.75);
+    }
+
+    .designs-cta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: clamp(8px, 2vw, 20px);
+      flex-wrap: wrap;
+    }
+
+    .designs-caption {
+      font-size: clamp(0.64rem, 1vw, 0.86rem);
+      line-height: 1.45;
+      color: var(--text-muted);
+      max-width: 190px;
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.75);
+    }
+
+    /* 3 Showcase Cards */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: clamp(8px, 2.4vw, 28px);
+    }
+
+    .showcase-card {
+      position: relative;
+      aspect-ratio: 3 / 4;
+      border-radius: clamp(12px, 2vw, 22px);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      transform: translateZ(0);
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.3s ease;
+    }
+
+    .showcase-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+
+    .showcase-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .showcase-card:hover img {
+      transform: scale(1.04);
+    }
+
+    .showcase-card__link {
+      position: relative;
+      display: block;
+      width: 100%;
+      height: 100%;
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .showcase-card__caption {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: clamp(14px, 3vw, 42px) clamp(8px, 2vw, 22px) clamp(8px, 1.8vw, 20px);
+      background: linear-gradient(180deg, transparent 0%, rgba(8, 1, 5, 0.86) 100%);
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .showcase-card__tag {
+      font-size: clamp(0.54rem, 0.85vw, 0.72rem);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .showcase-card__title {
+      font-size: clamp(0.68rem, 1.3vw, 1.08rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+    }
+
+    .showcase-card__stack {
+      font-size: clamp(0.54rem, 0.9vw, 0.78rem);
+      color: rgba(255, 255, 255, 0.74);
+    }
+
+    /* Subtle scroll reveal for section content */
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+
+    [data-reveal].is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    [data-delay="1"] { transition-delay: 0.08s; }
+    [data-delay="2"] { transition-delay: 0.16s; }
+    [data-delay="3"] { transition-delay: 0.24s; }
+
+    /* Section 4: Workflow Plan & Color Palette */
+    .workflow-section,
+    .palette-section {
+      padding: clamp(84px, 14vh, 148px) 0 clamp(84px, 13vh, 140px);
+      background: transparent;
+      border-top: 1px solid var(--line);
+    }
+
+    .eyebrow-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: transparent;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text);
+      margin-bottom: 24px;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.75);
+    }
+
+    .eyebrow-pill__dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 10px var(--accent);
+      flex-shrink: 0;
+    }
+
+    .wf-header {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: clamp(16px, 4.5vw, 72px);
+      align-items: end;
+      margin-bottom: clamp(28px, 7vh, 84px);
+    }
+
+    .wf-title,
+    .palette-title {
+      font-size: clamp(1.35rem, 3.8vw, 3.45rem);
+      font-weight: 500;
+      line-height: 1.1;
+      letter-spacing: -0.03em;
+      color: var(--text);
+      text-shadow: 0 4px 28px rgba(0, 0, 0, 0.72);
+    }
+
+    .wf-title em {
+      font-family: "Instrument Serif", Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: 1.12em;
+      letter-spacing: -0.01em;
+    }
+
+    .wf-desc {
+      font-size: clamp(0.68rem, 1.1vw, 0.92rem);
+      line-height: 1.58;
+      color: var(--text-soft);
+      max-width: 470px;
+      justify-self: end;
+      text-shadow: 0 2px 16px rgba(0, 0, 0, 0.78);
+    }
+
+    .wf-timeline {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      margin-bottom: clamp(28px, 6vh, 72px);
+    }
+
+    .wf-col {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: clamp(8px, 1.4vw, 14px);
+      padding: 10px clamp(6px, 1.8vw, 26px) 18px;
+      border-left: 1px dashed rgba(255, 255, 255, 0.16);
+      min-height: clamp(150px, 24vw, 310px);
+      min-width: 0;
+    }
+
+    .wf-col:first-child {
+      padding-left: 0;
+      border-left: none;
+    }
+
+    .wf-col--step-2 {
+      padding-top: clamp(28px, 6.2vw, 86px);
+    }
+
+    .wf-col--step-3 {
+      padding-top: clamp(56px, 11vw, 152px);
+    }
+
+    .wf-col--step-4 {
+      padding-top: clamp(84px, 17vw, 238px);
+    }
+
+    .wf-pill {
+      display: inline-flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: clamp(5px, 0.8vw, 10px);
+      max-width: 100%;
+      padding: clamp(5px, 0.8vw, 8px) clamp(6px, 0.8vw, 8px) clamp(5px, 0.8vw, 8px) clamp(7px, 1.1vw, 14px);
+      border-radius: clamp(12px, 2vw, 999px);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: transparent;
+      color: var(--text);
+      font-size: clamp(0.58rem, 1.05vw, 0.84rem);
+      font-weight: 500;
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.75);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease;
+    }
+
+    .wf-pill:hover {
+      transform: translateY(-2px);
+      border-color: rgba(255, 255, 255, 0.45);
+    }
+
+    .wf-pill svg {
+      width: clamp(11px, 1.2vw, 15px);
+      height: clamp(11px, 1.2vw, 15px);
+      color: var(--text-soft);
+      flex-shrink: 0;
+    }
+
+    .wf-pill__days {
+      padding: clamp(2px, 0.4vw, 4px) clamp(6px, 0.9vw, 10px);
+      border-radius: 999px;
+      background: #ffffff;
+      color: #0d0d0d;
+      font-size: clamp(0.52rem, 0.85vw, 0.74rem);
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      text-shadow: none;
+      white-space: nowrap;
+    }
+
+    .wf-footnote {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      max-width: 560px;
+      font-size: 0.84rem;
+      line-height: 1.55;
+      color: var(--text-soft);
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.78);
+    }
+
+    .wf-footnote .eyebrow-pill__dot {
+      margin-top: 6px;
+    }
+
+    /* Color Palette Section */
+    .palette-title {
+      max-width: 780px;
+      margin-bottom: clamp(48px, 8vh, 84px);
+    }
+
+    .palette-title .muted {
+      color: rgba(255, 255, 255, 0.56);
+    }
+
+    .palette-stage {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      align-items: center;
+      gap: clamp(8px, 3.2vw, 56px);
+    }
+
+    .palette-col {
+      display: flex;
+      flex-direction: column;
+      gap: clamp(12px, 3vw, 42px);
+      min-width: 0;
+    }
+
+    .palette-col--left {
+      padding-bottom: clamp(8px, 2vw, 24px);
+    }
+
+    .palette-col--right {
+      padding-top: clamp(8px, 2vw, 24px);
+    }
+
+    .pal-card {
+      background: transparent;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: clamp(10px, 1.5vw, 14px);
+      padding: clamp(9px, 1.6vw, 20px);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease;
+    }
+
+    .pal-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(255, 255, 255, 0.42);
+    }
+
+    .pal-card__head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .pal-card__name {
+      display: inline-flex;
+      align-items: center;
+      gap: clamp(5px, 0.8vw, 9px);
+      font-size: clamp(0.64rem, 1.15vw, 0.92rem);
+      font-weight: 600;
+      color: var(--text);
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.75);
+    }
+
+    .pal-card__swatch {
+      width: clamp(8px, 1vw, 11px);
+      height: clamp(8px, 1vw, 11px);
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      flex-shrink: 0;
+    }
+
+    .pal-card__desc {
+      font-size: clamp(0.56rem, 0.95vw, 0.78rem);
+      line-height: 1.44;
+      color: var(--text-muted);
+      margin-bottom: clamp(8px, 1.4vw, 14px);
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.75);
+    }
+
+    .pal-spec {
+      display: grid;
+      grid-template-columns: clamp(24px, 3.2vw, 44px) 1fr auto;
+      align-items: center;
+      gap: clamp(4px, 1vw, 12px);
+      padding: clamp(5px, 0.8vw, 8px) 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: clamp(0.54rem, 0.9vw, 0.76rem);
+      font-variant-numeric: tabular-nums;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.75);
+    }
+
+    .pal-spec__label {
+      color: var(--text-muted);
+      letter-spacing: 0.06em;
+      font-size: clamp(0.5rem, 0.75vw, 0.68rem);
+    }
+
+    .pal-spec__val {
+      color: var(--text);
+      font-weight: 500;
+      text-align: center;
+    }
+
+    .pal-spec__pct {
+      color: var(--text-soft);
+    }
+
+    .palette-ring-wrap {
+      display: grid;
+      place-items: center;
+      padding: clamp(2px, 0.8vw, 8px);
+    }
+
+    .palette-ring {
+      width: clamp(78px, 21vw, 310px);
+      height: clamp(78px, 21vw, 310px);
+      overflow: visible;
+    }
+
+    /* Section 4: Ready To Grow Contact Section */
+    .grow-section {
+      padding: clamp(84px, 14vh, 148px) 0 clamp(96px, 14vh, 150px);
+      background: transparent;
+      border-top: 1px solid var(--line);
+    }
+
+    .grow-headline {
+      display: flex;
+      flex-direction: column;
+      gap: clamp(6px, 1vw, 14px);
+      margin-bottom: clamp(48px, 8vh, 84px);
+    }
+
+    .grow-row-top {
+      display: flex;
+      align-items: center;
+      gap: clamp(16px, 2.6vw, 34px);
+      flex-wrap: wrap;
+    }
+
+    .grow-row-bottom {
+      display: flex;
+      align-items: center;
+      gap: clamp(12px, 3vw, 42px);
+      padding-left: clamp(20px, 12vw, 190px);
+      flex-wrap: nowrap;
+    }
+
+    .grow-display {
+      font-size: clamp(2.2rem, 9.6vw, 8.8rem);
+      font-weight: 400;
+      line-height: 0.88;
+      letter-spacing: -0.045em;
+      text-transform: uppercase;
+      color: var(--text);
+      text-shadow: 0 6px 34px rgba(0, 0, 0, 0.68);
+    }
+
+    .talk-card {
+      max-width: 240px;
+      background: transparent;
+    }
+
+    .talk-card__title {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text);
+      margin-bottom: 6px;
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.75);
+    }
+
+    .talk-card__copy {
+      font-size: 0.72rem;
+      line-height: 1.45;
+      color: var(--text-muted);
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.75);
+    }
+
+    .grow-sub {
+      font-size: clamp(1.35rem, 3.1vw, 2.9rem);
+      font-weight: 400;
+      line-height: 0.98;
+      letter-spacing: -0.03em;
+      text-transform: uppercase;
+      color: var(--text);
+      text-shadow: 0 4px 24px rgba(0, 0, 0, 0.7);
+    }
+
+    .grow-sub span {
+      color: rgba(255, 255, 255, 0.45);
+    }
+
+    .grow-form {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: clamp(14px, 4.5vw, 72px);
+      row-gap: clamp(20px, 4vh, 44px);
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      min-width: 0;
+    }
+
+    .field label {
+      font-size: clamp(0.6rem, 0.95vw, 0.78rem);
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.92);
+      margin-bottom: 6px;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.75);
+    }
+
+    .field-control {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 0;
+      padding: 8px 22px 10px 0;
+      font-family: inherit;
+      font-size: clamp(0.76rem, 1.1vw, 0.92rem);
+      color: var(--text);
+      outline: none;
+      appearance: none;
+      -webkit-appearance: none;
+      transition: border-color 0.25s ease;
+    }
+
+    .field input::placeholder {
+      color: rgba(255, 255, 255, 0.44);
+    }
+
+    .field input:focus,
+    .field select:focus {
+      border-bottom-color: var(--accent);
+    }
+
+    .field select {
+      cursor: pointer;
+    }
+
+    .field select option {
+      background: #14080e;
+      color: #ffffff;
+    }
+
+    .field-chevron {
+      position: absolute;
+      right: 4px;
+      pointer-events: none;
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    .grow-actions {
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+    }
+
+    .grow-status {
+      font-size: 0.88rem;
+      color: var(--text-soft);
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.75);
+      min-height: 1.2em;
+    }
+
+    /* Section 6: Stats Section */
+    .stats-section {
+      padding: clamp(56px, 12vh, 148px) 0;
+      background: transparent;
+      border-top: 1px solid var(--line);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(18px, 5vw, 96px);
+      max-width: 980px;
+      margin: 0 auto;
+      align-items: start;
+    }
+
+    .stat-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: clamp(8px, 1.5vw, 14px);
+    }
+
+    .stat-value {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 6px;
+      font-size: clamp(2.6rem, 9.2vw, 7.6rem);
+      font-weight: 500;
+      line-height: 0.94;
+      letter-spacing: -0.04em;
+      background: linear-gradient(180deg, #ffffff 0%, rgba(255, 255, 255, 0.66) 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 6px 26px rgba(0, 0, 0, 0.6));
+    }
+
+    .stat-unit {
+      font-size: 0.38em;
+      font-weight: 500;
+      letter-spacing: -0.02em;
+    }
+
+    .stat-caption {
+      font-size: clamp(0.68rem, 1.25vw, 1.04rem);
+      line-height: 1.48;
+      color: var(--text-soft);
+      max-width: 310px;
+      text-shadow: 0 2px 16px rgba(0, 0, 0, 0.78);
+    }
+
+    /* Section 7: Two-Line Person Spotlight */
+    .spotlight-section {
+      padding: clamp(56px, 12vh, 136px) 0 clamp(44px, 8vh, 88px);
+      background: transparent;
+      border-top: 1px solid var(--line);
+      overflow-x: clip;
+    }
+
+    .spotlight-stage {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr;
+      align-items: center;
+      min-height: clamp(260px, 58vw, 660px);
+    }
+
+    .spotlight-meta {
+      position: absolute;
+      top: clamp(4px, 3.5vw, 42px);
+      right: 0;
+      max-width: clamp(135px, 24vw, 245px);
+      text-align: right;
+      z-index: 3;
+    }
+
+    .spotlight-since {
+      font-size: clamp(0.62rem, 1vw, 0.88rem);
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--text);
+      margin-bottom: 4px;
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.78);
+    }
+
+    .spotlight-bio {
+      font-size: clamp(0.56rem, 0.95vw, 0.82rem);
+      line-height: 1.42;
+      color: var(--text-soft);
+      text-shadow: 0 2px 16px rgba(0, 0, 0, 0.8);
+    }
+
+    .spotlight-names {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: clamp(18px, 4vh, 44px);
+      width: 100%;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .spotlight-name {
+      font-size: clamp(2.4rem, 12.2vw, 11.4rem);
+      font-weight: 600;
+      line-height: 0.88;
+      letter-spacing: -0.045em;
+      text-transform: uppercase;
+      user-select: none;
+    }
+
+    .spotlight-name--top {
+      align-self: flex-start;
+      color: #ffffff;
+      text-shadow: 0 8px 36px rgba(0, 0, 0, 0.65);
+    }
+
+    .spotlight-name--bottom {
+      align-self: flex-end;
+      color: rgba(255, 255, 255, 0.72);
+      text-shadow: 0 8px 36px rgba(0, 0, 0, 0.65);
+    }
+
+    .spotlight-center {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: clamp(6px, 1.4vw, 14px);
+    }
+
+    .spotlight-tag {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-width: clamp(92px, 15vw, 170px);
+      padding: clamp(5px, 1vw, 10px) clamp(8px, 1.6vw, 18px);
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: transparent;
+      font-size: clamp(0.58rem, 1vw, 0.84rem);
+      font-weight: 500;
+      color: var(--text);
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.8);
+    }
+
+    .spotlight-tag__plus {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .spotlight-frame {
+      width: clamp(114px, 22vw, 290px);
+      aspect-ratio: 3 / 4;
+      padding: 2px;
+      border-radius: clamp(10px, 1.4vw, 14px);
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.14), rgba(255, 255, 255, 0.62));
+      box-shadow: 0 26px 70px rgba(0, 0, 0, 0.55);
+    }
+
+    .spotlight-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: clamp(8px, 1.2vw, 12px);
+      display: block;
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 28px 0;
+      background: transparent;
+      border-top: 1px solid var(--line);
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-copy {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.78);
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: clamp(14px, 2.2vw, 26px);
+      list-style: none;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      font-size: 0.84rem;
+      font-weight: 500;
+      color: var(--text-soft);
+      text-decoration: none;
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.78);
+      transition: color 0.25s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--text);
+    }
+
+    /* Animated Opening Cover Page (Orange-Red Hero + Dark Metrics Strip) */
+    html.cover-locked,
+    html.cover-locked body {
+      overflow: hidden;
+      height: 100%;
+    }
+
+    .cover-gate {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: flex;
+      flex-direction: column;
+      background: #141215;
+      color: var(--text);
+      cursor: pointer;
+      user-select: none;
+      overflow: hidden;
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .cover-gate.is-leaving {
+      opacity: 0;
+      transform: scale(1.03);
+      pointer-events: none;
+    }
+
+    .cover-gate[hidden] {
+      display: none;
+    }
+
+    .cover-hero-band {
+      position: relative;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: clamp(20px, 3.6vh, 42px) clamp(16px, 4.5vw, 64px) clamp(28px, 6vh, 64px);
+      overflow: hidden;
+      background:
+        radial-gradient(48% 72% at 78% 58%, rgba(176, 18, 30, 0.72) 0%, rgba(96, 8, 16, 0.44) 44%, #070204 82%);
+    }
+
+    #cover-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+      pointer-events: none;
+      opacity: 0.16;
+    }
+
+    .cover-nav {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      opacity: 0;
+      transform: translateY(10px);
+      animation: coverRise 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.08s forwards;
+    }
+
+    .cover-id {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .cover-id strong {
+      font-size: clamp(0.76rem, 1.3vw, 1.05rem);
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: #ffffff;
+    }
+
+    .cover-id span {
+      font-size: clamp(0.56rem, 0.9vw, 0.72rem);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #c82228;
+    }
+
+    .cover-mail {
+      display: inline-flex;
+      align-items: center;
+      gap: clamp(6px, 1vw, 10px);
+      font-size: clamp(0.62rem, 1vw, 0.84rem);
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.9);
+      white-space: nowrap;
+    }
+
+    .cover-mail__icon {
+      width: clamp(22px, 2.2vw, 28px);
+      height: clamp(22px, 2.2vw, 28px);
+      border-radius: 50%;
+      border: 1px solid rgba(200, 34, 40, 0.75);
+      display: grid;
+      place-items: center;
+      color: #ffffff;
+      flex-shrink: 0;
+    }
+
+    .cover-editorial {
+      position: relative;
+      z-index: 2;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      padding-top: clamp(88px, 19vh, 196px);
+      max-width: 1280px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .cover-serif-word {
+      position: relative;
+      z-index: 1;
+      font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(2.9rem, 11.4vw, 10.4rem);
+      font-weight: 800;
+      line-height: 0.86;
+      letter-spacing: -0.025em;
+      text-transform: uppercase;
+      background: linear-gradient(180deg, #b81d24 0%, #660a10 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      margin-bottom: clamp(18px, 3.2vh, 34px);
+      opacity: 0;
+      transform: translateY(16px);
+      animation: coverRise 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.14s forwards;
+    }
+
+    .cover-role-block {
+      position: relative;
+      z-index: 3;
+      max-width: clamp(220px, 50vw, 620px);
+      opacity: 0;
+      transform: translateY(18px);
+      animation: coverRise 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.24s forwards;
+    }
+
+    .cover-role-display {
+      font-family: "Bebas Neue", "Plus Jakarta Sans", sans-serif;
+      font-size: clamp(2.2rem, 6.4vw, 5.5rem);
+      font-weight: 400;
+      line-height: 0.92;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      color: #ffffff;
+      margin-bottom: clamp(10px, 2vh, 18px);
+      text-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    .cover-tagline {
+      font-size: clamp(0.76rem, 1.45vw, 1.18rem);
+      line-height: 1.45;
+      color: rgba(255, 255, 255, 0.86);
+      max-width: clamp(190px, 34vw, 390px);
+      margin-bottom: clamp(14px, 2.4vh, 24px);
+    }
+
+    .cover-red-bar {
+      display: block;
+      width: clamp(34px, 5vw, 60px);
+      height: 3px;
+      background: #c81e24;
+      border-radius: 999px;
+    }
+
+    .cover-portrait-col {
+      position: absolute;
+      right: clamp(-140px, -6vw, -20px);
+      bottom: 0;
+      z-index: 4;
+      width: clamp(280px, 48vw, 740px);
+      height: clamp(320px, 84vh, 780px);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      pointer-events: none;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: coverRise 0.95s cubic-bezier(0.22, 1, 0.36, 1) 0.22s forwards;
+    }
+
+    .cover-portrait-col::before {
+      content: "";
+      position: absolute;
+      inset: 14% 22% 8%;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(200, 26, 36, 0.34) 0%, transparent 68%);
+      filter: blur(26px);
+    }
+
+    .cover-portrait-col img {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 8%;
+      -webkit-mask-image: radial-gradient(ellipse 42% 76% at 50% 60%, #000 36%, rgba(0, 0, 0, 0.78) 54%, transparent 78%);
+      mask-image: radial-gradient(ellipse 42% 76% at 50% 60%, #000 36%, rgba(0, 0, 0, 0.78) 54%, transparent 78%);
+      filter: contrast(1.06) saturate(1.06);
+    }
+
+    @keyframes coverRise {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
 </head>
 <body>
+  <div id="cover-gate" class="cover-gate" role="dialog" aria-modal="true" aria-label="Portfolio cover screen" tabindex="0">
+    <div class="cover-hero-band">
+      <canvas id="cover-canvas" aria-hidden="true"></canvas>
 
-  <!-- Reading Progress Bar -->
-  <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+      <div class="cover-nav">
+        <div class="cover-id">
+          <strong>Jaslin Varghese</strong>
+          <span>Cyber Security &amp; Software Dev</span>
+        </div>
+        <span class="cover-mail">
+          <span class="cover-mail__icon" aria-hidden="true">
+            <svg width="13" height="13" viewBox="0 0 16 16" fill="none">
+              <rect x="2" y="3.5" width="12" height="9" rx="1.5" stroke="currentColor" stroke-width="1.4"/>
+              <path d="M2.5 4.5L8 8.75L13.5 4.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span>jaslinvp2004@gmail.com</span>
+        </span>
+      </div>
 
-  <!-- Ambient Background Lighting -->
-  <div class="bg-ambient-layer">
-    <div class="mesh-glow-1"></div>
-    <div class="mesh-glow-2"></div>
-    <div class="mesh-glow-3"></div>
+      <div class="cover-portrait-col" aria-hidden="true">
+        <img src="assets/cover-portrait.jpg" alt="Jaslin Varghese cover portrait" />
+      </div>
+
+      <div class="cover-editorial">
+        <h2 class="cover-serif-word">Portfolio</h2>
+        <div class="cover-role-block">
+          <p class="cover-role-display">Cyber Security</p>
+          <p class="cover-tagline">
+            Securing Systems. Building<br />
+            Software That Holds Up.
+          </p>
+          <span class="cover-red-bar" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
   </div>
-  <div class="bg-grid-overlay"></div>
 
-  <!-- Header / Navigation Bar -->
-  <header class="navbar">
-    <div class="container nav-container">
-      <a href="#home" class="logo">
-        <div class="logo-symbol">JV</div>
-        <span>Jaslin Varghese</span>
-      </a>
+  <canvas id="stage" aria-hidden="true"></canvas>
 
-      <nav>
-        <ul class="nav-links">
-          <li><a href="#home" class="nav-link active">Home</a></li>
-          <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="#skills" class="nav-link">Skills</a></li>
-          <li><a href="#projects" class="nav-link">Projects</a></li>
-          <li><a href="#experience" class="nav-link">Experience</a></li>
-          <li><a href="#certifications" class="nav-link">Education &amp; Certs</a></li>
-          <li><a href="#contact" class="nav-link">Contact</a></li>
-        </ul>
-      </nav>
-
-      <div class="nav-actions">
-        <a href="Jaslin_Varghese_Resume.pdf" download="Jaslin_Varghese_Resume.pdf" class="btn btn-secondary" title="Download Official Resume PDF">
-          <i class="fa-solid fa-file-arrow-down"></i> Resume PDF
-        </a>
-        <a href="#contact" class="btn btn-primary">
-          <i class="fa-solid fa-paper-plane"></i> Get in Touch
-        </a>
-        <button class="mobile-toggle" aria-label="Toggle navigation">
-          <i class="fa-solid fa-bars fa-lg"></i>
-        </button>
+  <div class="page">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#home" class="brand">Jaslin Varghese</a>
+        <nav class="nav-group" aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+          </ul>
+          <a href="#contact" class="pill-btn pill-btn--light">
+            <span>Get in touch</span>
+            <span class="pill-btn__icon" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </span>
+          </a>
+        </nav>
       </div>
-    </div>
-  </header>
+    </header>
 
-  <!-- Main Content -->
-  <main>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero-section">
-      <div class="container">
-        <div class="hero-grid">
-          
-          <!-- Hero Text -->
-          <div class="hero-text-content">
-            <div class="status-badge">
-              <span class="pulse-dot"></span>
-              <span>Available for Full-Time Roles &amp; Engineering Internships</span>
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="hero">
+        <div class="container">
+          <div class="hero-main">
+            <div class="hero-left" data-reveal>
+              <p class="hero-eyebrow">Hey, I'm Jaslin Varghese</p>
+              <h1 class="hero-title">Cyber<br />Security</h1>
             </div>
 
-            <h1 class="hero-title">
-              Hi, I'm <span class="gradient-accent">Jaslin Varghese</span>
-            </h1>
+            <div class="hero-right" data-reveal data-delay="1">
+              <h2 class="hero-subtitle">Secure systems should<br />feel effortless.</h2>
+              <p class="hero-copy">Computer Science &amp; Cyber Security graduate building resilient Python, AI, and web solutions from Malappuram, Kerala.</p>
+            </div>
+          </div>
 
-            <div class="hero-role-tag">
-              <i class="fa-solid fa-shield-halved" style="color: #6366f1;"></i>
-              <span id="typedHeroRole">Software Developer &amp; Cyber Security Engineer</span>
-              <span class="typing-cursor">|</span>
+          <div class="hero-services" data-reveal data-delay="2">
+            <div class="service-item">
+              <span class="service-num">#01</span>
+              <span class="service-name">Network Recon &amp; Auditing</span>
+            </div>
+            <div class="service-item">
+              <span class="service-num">#02</span>
+              <span class="service-name">Python, FastAPI &amp; AI/ML</span>
+            </div>
+            <div class="service-item">
+              <span class="service-num">#03</span>
+              <span class="service-name">Frontend &amp; Flutter UI</span>
+            </div>
+            <div class="service-item">
+              <span class="service-num">#04</span>
+              <span class="service-name">Linux, DBMS &amp; Core CS</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Organizations & Credentials Strip -->
+      <section class="brands-section" aria-label="Organizations and credentials">
+        <div class="container brands-row" data-reveal>
+          <p class="brands-label">Experience &amp; Credentials Verified With</p>
+          <div class="brands-logos">
+            <div class="brand-logo">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="2.2"/>
+              </svg>
+              <span>Elevate Labs</span>
+            </div>
+            <div class="brand-logo">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M5 4H19L12 12L5 4ZM5 20H19L12 12L5 20Z"/>
+              </svg>
+              <span>METALOOP</span>
+            </div>
+            <div class="brand-logo">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="2"/>
+                <path d="M12 3.5A8.5 8.5 0 0 0 12 20.5V3.5Z" fill="currentColor"/>
+              </svg>
+              <span>MuLearn</span>
+            </div>
+            <div class="brand-logo">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <circle cx="9.5" cy="12" r="6.5" fill="currentColor"/>
+                <circle cx="15.5" cy="12" r="6" stroke="currentColor" stroke-width="2"/>
+              </svg>
+              <span>IBM · OPSWAT</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Professional Summary + Featured Projects -->
+      <section id="about" class="designs-section">
+        <div class="container">
+          <div class="designs-header">
+            <div data-reveal>
+              <p class="designs-eyebrow">Professional Summary</p>
+              <h2 class="designs-title">Building Secure,<br />Efficient Systems<br />That Scale.</h2>
             </div>
 
-            <p class="hero-bio">
-              Computer Science &amp; Cyber Security graduate with hands-on experience in defensive cybersecurity, network reconnaissance, and modern full-stack development. Focused on engineering robust, high-performance, and secure digital architectures.
+            <div class="designs-right" data-reveal data-delay="1">
+              <p class="designs-lead">
+                B.Tech Computer Science &amp; Cyber Security graduate experienced with Wireshark, Nmap, Burp Suite, Autopsy, Python, C, and PostgreSQL.
+              </p>
+              <div class="designs-cta-row">
+                <p class="designs-caption">Malappuram, Kerala · github.com/Jaslin00</p>
+                <a href="projects.html" class="pill-btn pill-btn--accent">
+                  <span>View all projects</span>
+                  <span class="pill-btn__icon" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                      <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div id="projects" class="cards-grid">
+            <article class="showcase-card" data-reveal data-delay="1">
+              <a href="projects/bug-triaging.html" class="showcase-card__link">
+                <img src="assets/bug-triage-cover.jpg" alt="AI-Powered Bug Triaging System" />
+                <div class="showcase-card__caption">
+                  <span class="showcase-card__tag">#01 · AI &amp; NLP</span>
+                  <h3 class="showcase-card__title">AI-Powered Bug Triaging System</h3>
+                  <p class="showcase-card__stack">Python · FastAPI · DistilBERT · PyTorch · GitHub API</p>
+                </div>
+              </a>
+            </article>
+            <article class="showcase-card" data-reveal data-delay="2">
+              <a href="projects/eventhub.html" class="showcase-card__link">
+                <img src="assets/eventhub-cover.jpg" alt="EventHub College Event Management System" />
+                <div class="showcase-card__caption">
+                  <span class="showcase-card__tag">#02 · Full Stack</span>
+                  <h3 class="showcase-card__title">EventHub — Event Management</h3>
+                  <p class="showcase-card__stack">Python · HTML · CSS · JavaScript · PostgreSQL</p>
+                </div>
+              </a>
+            </article>
+            <article class="showcase-card" data-reveal data-delay="3">
+              <a href="projects/security-labs.html" class="showcase-card__link">
+                <img src="assets/security-labs-cover.jpg" alt="Cyber Security Reconnaissance and Auditing" />
+                <div class="showcase-card__caption">
+                  <span class="showcase-card__tag">#03 · Cyber Security</span>
+                  <h3 class="showcase-card__title">Recon, Phishing &amp; Audit Labs</h3>
+                  <p class="showcase-card__stack">Nmap · Wireshark · Hydra · Burp Suite · Autopsy</p>
+                </div>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Work Experience & Education Timeline -->
+      <section id="workflow" class="workflow-section">
+        <div class="container">
+          <div class="eyebrow-pill" data-reveal>
+            <span class="eyebrow-pill__dot" aria-hidden="true"></span>
+            <span>Experience &amp; Education</span>
+          </div>
+
+          <div class="wf-header">
+            <h2 class="wf-title" data-reveal>
+              Hands-on <em>experience</em> across<br />
+              security, software &amp; leadership.
+            </h2>
+            <p class="wf-desc" data-reveal data-delay="1">
+              From conducting network reconnaissance, phishing simulations, and Hydra password audits at Elevate Labs to building Flutter mobile UI at METALOOP, leading 100+ students at MuLearn, and specializing in Data Science &amp; Generative AI at SMEC Technologies.
             </p>
+          </div>
 
-            <div class="hero-cta-group">
-              <a href="#projects" class="btn btn-primary">
-                <i class="fa-solid fa-layer-group"></i> Explore Projects
-              </a>
-              <a href="Jaslin_Varghese_Resume.pdf" download="Jaslin_Varghese_Resume.pdf" class="btn btn-secondary">
-                <i class="fa-solid fa-file-pdf"></i> Download Resume (PDF)
-              </a>
-              <a href="#contact" class="btn btn-outline">
-                <i class="fa-solid fa-envelope"></i> Contact Me
-              </a>
+          <div class="wf-timeline" data-reveal data-delay="1">
+            <div class="wf-col">
+              <div class="wf-pill">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.7"/>
+                  <path d="M16 16L20 20" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                </svg>
+                <span>B.Tech CS &amp; Cyber Security</span>
+                <span class="wf-pill__days">2022–26</span>
+              </div>
+              <div class="wf-pill">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.7"/>
+                  <path d="M14.8 9.2L10.6 10.6L9.2 14.8L13.4 13.4L14.8 9.2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                </svg>
+                <span>Higher Secondary — CHSS</span>
+                <span class="wf-pill__days">2020–22</span>
+              </div>
             </div>
 
-            <div class="hero-socials">
-              <a href="https://github.com/Jaslin00" target="_blank" rel="noopener noreferrer" class="social-btn" title="GitHub Profile">
-                <i class="fa-brands fa-github fa-lg"></i>
-              </a>
-              <a href="https://linkedin.com/in/jaslin-varghese" target="_blank" rel="noopener noreferrer" class="social-btn" title="LinkedIn Profile">
-                <i class="fa-brands fa-linkedin-in fa-lg"></i>
-              </a>
-              <a href="mailto:jaslinvp2004@gmail.com" class="social-btn" title="Send Direct Email">
-                <i class="fa-solid fa-envelope fa-lg"></i>
-              </a>
-              <a href="tel:+919605983265" class="social-btn" title="Call / WhatsApp">
-                <i class="fa-solid fa-phone fa-lg"></i>
-              </a>
+            <div class="wf-col wf-col--step-2">
+              <div class="wf-pill">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="4" y="5" width="16" height="14" rx="2.5" stroke="currentColor" stroke-width="1.7"/>
+                  <path d="M4 10H20M10 10V19" stroke="currentColor" stroke-width="1.7"/>
+                </svg>
+                <span>Campus Co-Lead · MuLearn</span>
+                <span class="wf-pill__days">2024–25</span>
+              </div>
+            </div>
+
+            <div class="wf-col wf-col--step-3">
+              <div class="wf-pill">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M12 3.5L13.9 8.6L19 10.5L13.9 12.4L12 17.5L10.1 12.4L5 10.5L10.1 8.6L12 3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                </svg>
+                <span>Cyber Security Intern · Elevate</span>
+                <span class="wf-pill__days">May–Jun 25</span>
+              </div>
+              <div class="wf-pill">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="6" y="6" width="12" height="12" rx="2.5" stroke="currentColor" stroke-width="1.7"/>
+                  <path d="M9 12H15M12 9V15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                </svg>
+                <span>Flutter Dev Intern · METALOOP</span>
+                <span class="wf-pill__days">Jun 2025</span>
+              </div>
+            </div>
+
+            <div class="wf-col wf-col--step-4">
+              <div class="wf-pill">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <rect x="4" y="4" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.7"/>
+                  <rect x="13" y="4" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.7"/>
+                  <rect x="4" y="13" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.7"/>
+                  <rect x="13" y="13" width="7" height="7" rx="1.5" stroke="currentColor" stroke-width="1.7"/>
+                </svg>
+                <span>Data Science &amp; GenAI · SMEC</span>
+                <span class="wf-pill__days">Present</span>
+              </div>
             </div>
           </div>
 
-          <!-- Hero Profile Card -->
-          <div class="profile-card-wrapper">
-            <div class="pro-card profile-card">
-              <div class="profile-img-box">
-                <img src="assets/images/profile.jpg" alt="Jaslin Varghese - Software &amp; Cyber Security Engineer" class="profile-img">
-                <div class="profile-floating-chip">
-                  <span class="pulse-dot"></span> Available for Roles
-                </div>
-              </div>
-              <div class="profile-info">
-                <h3 class="profile-name">Jaslin Varghese</h3>
-                <div class="profile-title">B.Tech in CS &amp; Cyber Security</div>
-                <p style="font-size: 0.84rem; color: var(--text-secondary); margin-top: 0.25rem;">
-                  University College of Engineering, Thodupuzha
-                </p>
-                <div class="profile-meta-row">
-                  <span class="profile-meta-item"><i class="fa-solid fa-location-dot" style="color: #38bdf8;"></i> Kerala, India</span>
-                  <span class="profile-meta-item"><i class="fa-solid fa-certificate" style="color: #6366f1;"></i> 3x Certified</span>
-                </div>
-              </div>
-            </div>
-          </div>
-
+          <p class="wf-footnote" data-reveal data-delay="2">
+            <span class="eyebrow-pill__dot" aria-hidden="true"></span>
+            <span>Certified in Python for Data Science &amp; AI (IBM, 2026), Cybersecurity Job Simulation (Forage &amp; Mastercard, 2025), Critical Infrastructure Protection (OPSWAT, 2025), and TCS iON Career Edge (2025).</span>
+          </p>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Key Metrics Strip -->
-    <div class="metrics-strip">
-      <div class="container">
-        <div class="metrics-grid">
-          <div class="metric-item">
-            <div class="metric-val gradient-accent count-up" data-target="2026">2026</div>
-            <div class="metric-label">B.Tech Graduation Year</div>
+      <!-- Technical Skills Matrix Section -->
+      <section id="palette" class="palette-section">
+        <div class="container">
+          <div class="eyebrow-pill" data-reveal>
+            <span class="eyebrow-pill__dot" aria-hidden="true"></span>
+            <span>Technical Skills</span>
           </div>
-          <div class="metric-item">
-            <div class="metric-val gradient-accent count-up" data-target="100" data-suffix="+">100+</div>
-            <div class="metric-label">Students Mentored (MuLearn)</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-val gradient-accent count-up" data-target="10" data-suffix="+">10+</div>
-            <div class="metric-label">Technical Events Coordinated</div>
-          </div>
-          <div class="metric-item">
-            <div class="metric-val gradient-accent count-up" data-target="3">3</div>
-            <div class="metric-label">Industry Certifications</div>
-          </div>
-        </div>
-      </div>
-    </div>
 
-    <!-- About Me Section -->
-    <section id="about" class="reveal">
-      <div class="container">
-        <div class="section-header">
-          <div class="badge-pill"><i class="fa-solid fa-user"></i> Professional Profile</div>
-          <h2 class="section-title">Engineering Secure, Scalable Systems</h2>
-          <p class="section-subtitle">Bridging practical software development with deep cybersecurity foundations and collaborative leadership.</p>
-        </div>
+          <h2 class="palette-title" data-reveal>
+            Grounded in <span class="muted">cybersecurity</span>,<br />
+            software engineering, and<br />
+            <span class="muted">modern AI</span> tooling.
+          </h2>
 
-        <div class="about-grid">
-          
-          <!-- Narrative & Focus Pillars -->
-          <div class="pro-card about-card">
-            <h3 style="font-family: var(--font-heading); font-size: 1.35rem; font-weight: 700; color: var(--text-primary); margin-bottom: 1rem;">
-              About My Background
-            </h3>
-            <p class="about-narrative">
-              I am a <strong>Computer Science and Engineering (Cyber Security)</strong> graduate based in Kerala, India. My passion lies in constructing resilient, high-integrity digital products that remain secure from the ground up.
-            </p>
-            <p class="about-narrative">
-              Through academic engineering and industry internships with <strong>Elevate Labs</strong> and <strong>METALOOP</strong>, I have cultivated hands-on capabilities across network traffic analysis, vulnerability auditing, and full-stack software development with Python, FastAPI, and PostgreSQL.
-            </p>
-
-            <div class="pillars-grid">
-              
-              <div class="pillar-item">
-                <div class="pillar-icon"><i class="fa-solid fa-shield-virus"></i></div>
-                <div>
-                  <div class="pillar-title">Defensive Cybersecurity &amp; Network Auditing</div>
-                  <div class="pillar-desc">Traffic packet analysis, network reconnaissance, open port scanning, and simulated phishing/credential auditing using tools like Wireshark, Nmap, and Hydra.</div>
+          <div class="palette-stage" data-reveal data-delay="1">
+            <div class="palette-col palette-col--left">
+              <article class="pal-card">
+                <div class="pal-card__head">
+                  <span class="pal-card__name">
+                    <span class="pal-card__swatch" style="background: #ff551a;"></span>
+                    Security Tools
+                  </span>
                 </div>
-              </div>
-
-              <div class="pillar-item">
-                <div class="pillar-icon"><i class="fa-solid fa-server"></i></div>
-                <div>
-                  <div class="pillar-title">Modern Backend &amp; Architecture</div>
-                  <div class="pillar-desc">Asynchronous APIs, relational database design with PostgreSQL, role-based access control (RBAC), and real-time streaming architectures.</div>
+                <p class="pal-card__desc">Network reconnaissance, packet inspection, web auditing, forensics &amp; OSINT.</p>
+                <div class="pal-spec">
+                  <span class="pal-spec__label">NET</span>
+                  <span class="pal-spec__val">Wireshark · Nmap · Burp</span>
+                  <span class="pal-spec__pct">Lab</span>
                 </div>
-              </div>
-
-              <div class="pillar-item">
-                <div class="pillar-icon"><i class="fa-solid fa-brain"></i></div>
-                <div>
-                  <div class="pillar-title">Applied AI &amp; NLP Engineering</div>
-                  <div class="pillar-desc">Leveraging fine-tuned transformer models (DistilBERT) and zero-shot NLP to automate complex processes like bug triaging and issue severity estimation.</div>
+                <div class="pal-spec">
+                  <span class="pal-spec__label">AUDIT</span>
+                  <span class="pal-spec__val">Hydra · Autopsy · Recon-ng</span>
+                  <span class="pal-spec__pct">Core</span>
                 </div>
-              </div>
+              </article>
 
-            </div>
-          </div>
-
-          <!-- Quick Specs & Soft Skills -->
-          <div class="pro-card about-card">
-            <h3 style="font-family: var(--font-heading); font-size: 1.35rem; font-weight: 700; color: var(--text-primary); margin-bottom: 1.25rem;">
-              Quick Specifications
-            </h3>
-
-            <div class="specs-list">
-              <div class="spec-tile">
-                <div class="spec-left">
-                  <i class="fa-solid fa-location-dot spec-icon"></i>
-                  <span class="spec-label">Location</span>
+              <article class="pal-card">
+                <div class="pal-card__head">
+                  <span class="pal-card__name">
+                    <span class="pal-card__swatch" style="background: #ffffff;"></span>
+                    Languages &amp; Web
+                  </span>
                 </div>
-                <span class="spec-val">Malappuram, Kerala, India</span>
-              </div>
-
-              <div class="spec-tile">
-                <div class="spec-left">
-                  <i class="fa-solid fa-graduation-cap spec-icon"></i>
-                  <span class="spec-label">Degree</span>
+                <p class="pal-card__desc">Backend APIs, data analysis, responsive interfaces, and cross-platform UI.</p>
+                <div class="pal-spec">
+                  <span class="pal-spec__label">CODE</span>
+                  <span class="pal-spec__val">Python (Pandas) · C · Java</span>
+                  <span class="pal-spec__pct">Dev</span>
                 </div>
-                <span class="spec-val">B.Tech in CS &amp; Cyber Security</span>
-              </div>
-
-              <div class="spec-tile">
-                <div class="spec-left">
-                  <i class="fa-solid fa-building-columns spec-icon"></i>
-                  <span class="spec-label">Institution</span>
+                <div class="pal-spec">
+                  <span class="pal-spec__label">WEB</span>
+                  <span class="pal-spec__val">HTML · CSS · JavaScript</span>
+                  <span class="pal-spec__pct">UI</span>
                 </div>
-                <span class="spec-val">UCE Thodupuzha (2022–2026)</span>
-              </div>
+              </article>
+            </div>
 
-              <div class="spec-tile">
-                <div class="spec-left">
-                  <i class="fa-solid fa-envelope spec-icon"></i>
-                  <span class="spec-label">Email</span>
+            <div class="palette-ring-wrap" aria-hidden="true">
+              <svg class="palette-ring" viewBox="0 0 320 320" fill="none">
+                <circle cx="160" cy="160" r="122" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+                <circle cx="160" cy="160" r="102" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+                <!-- Segmented skill arcs -->
+                <circle cx="160" cy="160" r="112" stroke="rgba(255,255,255,0.22)" stroke-width="18" stroke-dasharray="150 554" stroke-dashoffset="0" stroke-linecap="round"/>
+                <circle cx="160" cy="160" r="112" stroke="#ffffff" stroke-width="18" stroke-dasharray="140 564" stroke-dashoffset="-176" stroke-linecap="round"/>
+                <circle cx="160" cy="160" r="112" stroke="#ff551a" stroke-width="18" stroke-dasharray="130 574" stroke-dashoffset="-352" stroke-linecap="round"/>
+                <circle cx="160" cy="160" r="112" stroke="rgba(255,255,255,0.08)" stroke-width="18" stroke-dasharray="150 554" stroke-dashoffset="-518" stroke-linecap="round"/>
+                <!-- Orbital node markers -->
+                <circle cx="160" cy="48" r="8" fill="#ffffff"/>
+                <circle cx="272" cy="160" r="7" fill="rgba(255,255,255,0.35)" stroke="#ffffff" stroke-width="1.5"/>
+                <circle cx="160" cy="272" r="8" fill="#ff551a" stroke="#ffffff" stroke-width="1.5"/>
+                <circle cx="48" cy="160" r="7" fill="#180b12" stroke="rgba(255,255,255,0.45)" stroke-width="1.5"/>
+              </svg>
+            </div>
+
+            <div class="palette-col palette-col--right">
+              <article class="pal-card">
+                <div class="pal-card__head">
+                  <span class="pal-card__name">
+                    <span class="pal-card__swatch" style="background: #180b12;"></span>
+                    AI &amp; Dev Tools
+                  </span>
                 </div>
-                <span class="spec-val">jaslinvp2004@gmail.com</span>
-              </div>
-
-              <div class="spec-tile">
-                <div class="spec-left">
-                  <i class="fa-solid fa-phone spec-icon"></i>
-                  <span class="spec-label">Phone</span>
+                <p class="pal-card__desc">AI-assisted workflows, transformer models, and modern development tooling.</p>
+                <div class="pal-spec">
+                  <span class="pal-spec__label">AI</span>
+                  <span class="pal-spec__val">ChatGPT · Gemini · Cursor</span>
+                  <span class="pal-spec__pct">GenAI</span>
                 </div>
-                <span class="spec-val">+91 96059 83265</span>
-              </div>
-
-              <div class="spec-tile">
-                <div class="spec-left">
-                  <i class="fa-solid fa-language spec-icon"></i>
-                  <span class="spec-label">Languages</span>
+                <div class="pal-spec">
+                  <span class="pal-spec__label">ENV</span>
+                  <span class="pal-spec__val">VS Code · Antigravity · Linux</span>
+                  <span class="pal-spec__pct">IDE</span>
                 </div>
-                <span class="spec-val">Malayalam, English, Hindi, Tamil</span>
-              </div>
-            </div>
+              </article>
 
-            <div style="margin-top: 1.8rem;">
-              <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); font-weight: 600; display: block; margin-bottom: 0.6rem;">
-                Professional &amp; Soft Skills
-              </span>
-              <div class="skill-badges-flow">
-                <span class="tech-pill"><i class="fa-solid fa-users"></i> Team Management</span>
-                <span class="tech-pill"><i class="fa-solid fa-comments"></i> Communication</span>
-                <span class="tech-pill"><i class="fa-solid fa-handshake"></i> Agile Collaboration</span>
-                <span class="tech-pill"><i class="fa-solid fa-lightbulb"></i> Problem Solving</span>
-                <span class="tech-pill"><i class="fa-solid fa-crown"></i> Leadership</span>
-                <span class="tech-pill"><i class="fa-solid fa-sliders"></i> Adaptability</span>
-              </div>
-            </div>
-
-            <div style="margin-top: 1.8rem;">
-              <a href="Jaslin_Varghese_Resume.pdf" download="Jaslin_Varghese_Resume.pdf" class="btn btn-primary" style="width: 100%;">
-                <i class="fa-solid fa-file-arrow-down"></i> Download Official Resume (PDF)
-              </a>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Technical Skills Section -->
-    <section id="skills" class="reveal" style="background: rgba(12, 18, 30, 0.45);">
-      <div class="container">
-        <div class="section-header">
-          <div class="badge-pill"><i class="fa-solid fa-code"></i> Technical Stack</div>
-          <h2 class="section-title">Core Skills &amp; Competencies</h2>
-          <p class="section-subtitle">A balanced toolkit encompassing security tools, modern programming languages, database architectures, and fundamental computer science.</p>
-        </div>
-
-        <!-- Filter Navigation -->
-        <div class="skills-filter-nav">
-          <button class="filter-btn active" data-filter="all">All Domains</button>
-          <button class="filter-btn" data-filter="security">Cybersecurity &amp; Tools</button>
-          <button class="filter-btn" data-filter="languages">Languages &amp; Web</button>
-          <button class="filter-btn" data-filter="backend">Backend &amp; AI Stack</button>
-          <button class="filter-btn" data-filter="core">Core CS &amp; Dev Tools</button>
-        </div>
-
-        <div class="skills-grid">
-          
-          <!-- Card 1: Cybersecurity -->
-          <div class="pro-card skill-card" data-category="security">
-            <div>
-              <div class="skill-card-top">
-                <div class="skill-category-icon"><i class="fa-solid fa-shield-halved"></i></div>
-                <h3 class="skill-card-title">Cyber Security</h3>
-              </div>
-              <p class="skill-card-desc">
-                Defensive monitoring, port enumeration, network packet inspection, and vulnerability reconnaissance.
-              </p>
-            </div>
-            <div class="skill-badges-flow">
-              <span class="tech-pill">Wireshark</span>
-              <span class="tech-pill">Nmap</span>
-              <span class="tech-pill">Burp Suite</span>
-              <span class="tech-pill">Hydra</span>
-              <span class="tech-pill">Autopsy</span>
-              <span class="tech-pill">Recon-ng</span>
-              <span class="tech-pill">Kali Linux</span>
-              <span class="tech-pill">Steganography</span>
-            </div>
-          </div>
-
-          <!-- Card 2: Programming Languages -->
-          <div class="pro-card skill-card" data-category="languages">
-            <div>
-              <div class="skill-card-top">
-                <div class="skill-category-icon"><i class="fa-solid fa-code"></i></div>
-                <h3 class="skill-card-title">Programming</h3>
-              </div>
-              <p class="skill-card-desc">
-                Clean, modular programming for server microservices, systems code, and mobile prototypes.
-              </p>
-            </div>
-            <div class="skill-badges-flow">
-              <span class="tech-pill">Python (Proficient)</span>
-              <span class="tech-pill">C Programming</span>
-              <span class="tech-pill">Java (Basics)</span>
-              <span class="tech-pill">JavaScript</span>
-              <span class="tech-pill">Dart / Flutter</span>
-              <span class="tech-pill">SQL</span>
-              <span class="tech-pill">Bash</span>
-            </div>
-          </div>
-
-          <!-- Card 3: Backend & AI -->
-          <div class="pro-card skill-card" data-category="backend">
-            <div>
-              <div class="skill-card-top">
-                <div class="skill-category-icon"><i class="fa-solid fa-server"></i></div>
-                <h3 class="skill-card-title">Backend &amp; AI Stack</h3>
-              </div>
-              <p class="skill-card-desc">
-                Asynchronous API frameworks, transformer NLP models, and real-time client-server communication.
-              </p>
-            </div>
-            <div class="skill-badges-flow">
-              <span class="tech-pill">FastAPI</span>
-              <span class="tech-pill">DistilBERT</span>
-              <span class="tech-pill">PyTorch</span>
-              <span class="tech-pill">PostgreSQL</span>
-              <span class="tech-pill">WebSockets</span>
-              <span class="tech-pill">Zero-Shot NLP</span>
-              <span class="tech-pill">RESTful APIs</span>
-            </div>
-          </div>
-
-          <!-- Card 4: Frontend & Mobile -->
-          <div class="pro-card skill-card" data-category="languages">
-            <div>
-              <div class="skill-card-top">
-                <div class="skill-category-icon"><i class="fa-solid fa-laptop-code"></i></div>
-                <h3 class="skill-card-title">Frontend &amp; UI</h3>
-              </div>
-              <p class="skill-card-desc">
-                Responsive web application user interfaces and mobile prototypes built with reactive state management.
-              </p>
-            </div>
-            <div class="skill-badges-flow">
-              <span class="tech-pill">HTML5</span>
-              <span class="tech-pill">CSS3</span>
-              <span class="tech-pill">JavaScript (ES6+)</span>
-              <span class="tech-pill">Flutter Mobile UI</span>
-              <span class="tech-pill">Responsive Design</span>
-              <span class="tech-pill">UI State Patterns</span>
-            </div>
-          </div>
-
-          <!-- Card 5: Core Computer Science -->
-          <div class="pro-card skill-card" data-category="core">
-            <div>
-              <div class="skill-card-top">
-                <div class="skill-category-icon"><i class="fa-solid fa-microchip"></i></div>
-                <h3 class="skill-card-title">Core CS Concepts</h3>
-              </div>
-              <p class="skill-card-desc">
-                Theoretical computer science fundamentals providing strong mathematical and algorithmic problem-solving ability.
-              </p>
-            </div>
-            <div class="skill-badges-flow">
-              <span class="tech-pill">Data Structures</span>
-              <span class="tech-pill">Database Systems (DBMS)</span>
-              <span class="tech-pill">Operating Systems</span>
-              <span class="tech-pill">Computer Networks</span>
-              <span class="tech-pill">RBAC Security</span>
-            </div>
-          </div>
-
-          <!-- Card 6: Dev Tools & AI Workflows -->
-          <div class="pro-card skill-card" data-category="core">
-            <div>
-              <div class="skill-card-top">
-                <div class="skill-category-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
-                <h3 class="skill-card-title">Tools &amp; Workflows</h3>
-              </div>
-              <p class="skill-card-desc">
-                Modern developer environments, version control systems, and AI-assisted engineering workflows.
-              </p>
-            </div>
-            <div class="skill-badges-flow">
-              <span class="tech-pill">Linux / Unix CLI</span>
-              <span class="tech-pill">Git &amp; GitHub</span>
-              <span class="tech-pill">VS Code</span>
-              <span class="tech-pill">Cursor AI</span>
-              <span class="tech-pill">Antigravity</span>
-              <span class="tech-pill">ChatGPT &amp; Gemini</span>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Featured Projects Section -->
-    <section id="projects" class="reveal">
-      <div class="container">
-        <div class="section-header">
-          <div class="badge-pill"><i class="fa-solid fa-diagram-project"></i> Portfolio Showcase</div>
-          <h2 class="section-title">Engineered Projects &amp; Implementations</h2>
-          <p class="section-subtitle">Real-world applications highlighting intelligent machine learning pipelines, role-based platforms, and security simulations.</p>
-        </div>
-
-        <div class="projects-grid">
-          
-          <!-- Project 1: AI-Powered Bug Triaging -->
-          <div class="pro-card project-card">
-            <div class="project-media-wrap">
-              <img src="assets/images/project-bugtriage.svg" alt="AI Bug Triaging Architecture Preview" class="project-cover-img">
-              <span class="project-tag-float">
-                <i class="fa-solid fa-microchip"></i> AI &amp; Backend
-              </span>
-            </div>
-            <div class="project-body">
-              <h3 class="project-heading">AI-Powered Bug Triaging System</h3>
-              <p class="project-summary">
-                An intelligent backend triage system utilizing Python, FastAPI, and transformer models to classify incoming bug reports, predict severity, and assign developers automatically.
-              </p>
-              <ul class="project-key-points">
-                <li>Automated bug classification &amp; developer matching utilizing <strong>Zero-Shot NLP</strong>.</li>
-                <li>Real-time GitHub Webhook synchronization and bi-directional <strong>WebSocket</strong> broadcast stream.</li>
-                <li>Classified bug severity via fine-tuned <strong>DistilBERT</strong> transformer models factoring workload &amp; skill affinity.</li>
-              </ul>
-              <div class="project-stack-wrap">
-                <span class="stack-item">Python</span>
-                <span class="stack-item">FastAPI</span>
-                <span class="stack-item">DistilBERT</span>
-                <span class="stack-item">PyTorch</span>
-                <span class="stack-item">PostgreSQL</span>
-                <span class="stack-item">WebSockets</span>
-                <span class="stack-item">GitHub API</span>
-              </div>
-              <div class="project-action-bar">
-                <a href="https://github.com/Jaslin00" target="_blank" rel="noopener noreferrer" class="project-btn-link">
-                  <i class="fa-brands fa-github"></i> GitHub Code <i class="fa-solid fa-arrow-right fa-xs"></i>
-                </a>
-                <button class="btn-open-modal" onclick="openRunModal('bugtriage')">
-                  <i class="fa-solid fa-terminal"></i> Architecture Specs
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 2: EventHub -->
-          <div class="pro-card project-card">
-            <div class="project-media-wrap">
-              <img src="assets/images/project-eventhub.svg" alt="EventHub Management System Preview" class="project-cover-img">
-              <span class="project-tag-float">
-                <i class="fa-solid fa-calendar-check"></i> Web &amp; Security
-              </span>
-            </div>
-            <div class="project-body">
-              <h3 class="project-heading">EventHub — College Event Management System</h3>
-              <p class="project-summary">
-                A centralized digital management portal engineered for academic symposiums, workshop registrations, participant verification, and live competition scoreboards.
-              </p>
-              <ul class="project-key-points">
-                <li>Implemented <strong>Role-Based Access Control (RBAC)</strong> with dedicated organizer admin dashboards.</li>
-                <li>Secure login system enforcing unique participant credential checks and session token verification.</li>
-                <li>Live scoreboard synchronization backed by relational <strong>PostgreSQL</strong> database transactions.</li>
-              </ul>
-              <div class="project-stack-wrap">
-                <span class="stack-item">Python</span>
-                <span class="stack-item">PostgreSQL</span>
-                <span class="stack-item">JavaScript</span>
-                <span class="stack-item">HTML5 / CSS3</span>
-                <span class="stack-item">RBAC Security</span>
-              </div>
-              <div class="project-action-bar">
-                <a href="https://github.com/Jaslin00" target="_blank" rel="noopener noreferrer" class="project-btn-link">
-                  <i class="fa-brands fa-github"></i> GitHub Code <i class="fa-solid fa-arrow-right fa-xs"></i>
-                </a>
-                <button class="btn-open-modal" onclick="openRunModal('eventhub')">
-                  <i class="fa-solid fa-terminal"></i> Architecture Specs
-                </button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 3: Network Recon & Lab Auditing Suite -->
-          <div class="pro-card project-card">
-            <div class="project-media-wrap">
-              <img src="assets/images/project-recon.svg" alt="Network Recon Preview" class="project-cover-img">
-              <span class="project-tag-float">
-                <i class="fa-solid fa-shield-virus"></i> Security Lab
-              </span>
-            </div>
-            <div class="project-body">
-              <h3 class="project-heading">Network Recon &amp; Threat Audit Lab</h3>
-              <p class="project-summary">
-                Practical cybersecurity simulations covering stealth reconnaissance, anomalous traffic inspection, credential auditing, and awareness simulations.
-              </p>
-              <ul class="project-key-points">
-                <li>Conducted host and port reconnaissance using <strong>Nmap &amp; Wireshark</strong> in simulated network environments.</li>
-                <li>Designed phishing simulations targeting mock cohorts; analyzed click-through metrics for awareness training.</li>
-                <li>Executed LSB steganographic image analysis and password auditing via <strong>Hydra</strong> in lab environments.</li>
-              </ul>
-              <div class="project-stack-wrap">
-                <span class="stack-item">Wireshark</span>
-                <span class="stack-item">Nmap</span>
-                <span class="stack-item">Hydra</span>
-                <span class="stack-item">Autopsy</span>
-                <span class="stack-item">Kali Linux</span>
-                <span class="stack-item">Packet Analysis</span>
-              </div>
-              <div class="project-action-bar">
-                <a href="https://github.com/Jaslin00" target="_blank" rel="noopener noreferrer" class="project-btn-link">
-                  <i class="fa-brands fa-github"></i> GitHub Repos <i class="fa-solid fa-arrow-right fa-xs"></i>
-                </a>
-                <button class="btn-open-modal" onclick="openRunModal('recon')">
-                  <i class="fa-solid fa-terminal"></i> Lab Specs
-                </button>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Work Experience & Leadership Section -->
-    <section id="experience" class="reveal" style="background: rgba(12, 18, 30, 0.45);">
-      <div class="container">
-        <div class="section-header">
-          <div class="badge-pill"><i class="fa-solid fa-briefcase"></i> Experience</div>
-          <h2 class="section-title">Industry Experience &amp; Leadership</h2>
-          <p class="section-subtitle">Real-world internships in cybersecurity and application development, along with active student leadership.</p>
-        </div>
-
-        <div class="timeline-container">
-          
-          <!-- Experience 1: Elevate Labs -->
-          <div class="timeline-block">
-            <div class="timeline-bullet"></div>
-            <div class="pro-card timeline-card">
-              <div class="timeline-top-row">
-                <div>
-                  <h3 class="timeline-designation">Cyber Security Intern</h3>
-                  <div class="timeline-company">Elevate Labs</div>
+              <article class="pal-card">
+                <div class="pal-card__head">
+                  <span class="pal-card__name">
+                    <span class="pal-card__swatch" style="background: #080105;"></span>
+                    Core CS &amp; Systems
+                  </span>
                 </div>
-                <span class="timeline-duration">May 2025 – Jun 2025 • Remote</span>
-              </div>
-              <ul class="timeline-work-list">
-                <li>Conducted network reconnaissance using Nmap &amp; Wireshark; identified open ports and anomalous traffic in simulated environments.</li>
-                <li>Designed phishing simulations targeting mock user groups; analysed click-through rates for awareness training reports.</li>
-                <li>Performed steganography analysis on image files and practised password auditing using Hydra in controlled lab environments.</li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- Experience 2: METALOOP -->
-          <div class="timeline-block">
-            <div class="timeline-bullet"></div>
-            <div class="pro-card timeline-card">
-              <div class="timeline-top-row">
-                <div>
-                  <h3 class="timeline-designation">Flutter Developer Intern</h3>
-                  <div class="timeline-company">METALOOP</div>
+                <p class="pal-card__desc">Solid computer science foundations, OS environments, and spoken languages.</p>
+                <div class="pal-spec">
+                  <span class="pal-spec__label">CS</span>
+                  <span class="pal-spec__val">Data Structures · DBMS · OS</span>
+                  <span class="pal-spec__pct">B.Tech</span>
                 </div>
-                <span class="timeline-duration">Jun 2025 • Ernakulam, Kerala</span>
-              </div>
-              <ul class="timeline-work-list">
-                <li>Built UI components and practised state management patterns for a mobile application prototype.</li>
-                <li>Participated in agile standups and sprint planning; collaborated with cross-functional team on feature delivery.</li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- Experience 3: MuLearn -->
-          <div class="timeline-block">
-            <div class="timeline-bullet"></div>
-            <div class="pro-card timeline-card">
-              <div class="timeline-top-row">
-                <div>
-                  <h3 class="timeline-designation">Campus Co-Lead</h3>
-                  <div class="timeline-company">MuLearn (Kerala Govt &amp; GTech Initiative)</div>
+                <div class="pal-spec">
+                  <span class="pal-spec__label">OS</span>
+                  <span class="pal-spec__val">Kali Linux · Windows</span>
+                  <span class="pal-spec__pct">Sys</span>
                 </div>
-                <span class="timeline-duration">Feb 2024 – Jan 2025 • UCE Thodupuzha</span>
-              </div>
-              <ul class="timeline-work-list">
-                <li>Led MuLearn chapter for 100+ students; coordinated 10+ technical events and hands-on workshops across the academic year.</li>
-                <li>Mentored junior members in tech skill pathways; grew active chapter participation by 40% within 8 months.</li>
-                <li>Fostered peer-to-peer coding culture, organized bootcamps, and bridged students with tech industry mentors.</li>
-              </ul>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Certifications & Education Section -->
-    <section id="certifications" class="reveal">
-      <div class="container">
-        <div class="section-header">
-          <div class="badge-pill"><i class="fa-solid fa-graduation-cap"></i> Credentials</div>
-          <h2 class="section-title">Certifications &amp; Education</h2>
-          <p class="section-subtitle">Verified professional simulations and academic engineering degrees.</p>
-        </div>
-
-        <h3 style="font-family: var(--font-heading); font-size: 1.25rem; font-weight: 700; color: var(--text-primary); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.6rem;">
-          <i class="fa-solid fa-certificate" style="color: #6366f1;"></i> Verified Industry Certifications
-        </h3>
-
-        <div class="cert-grid" style="margin-bottom: 3.5rem;">
-          
-          <!-- Cert 1: Mastercard -->
-          <div class="pro-card cert-card">
-            <div class="cert-icon-box">
-              <i class="fa-solid fa-building-shield"></i>
-            </div>
-            <div>
-              <h4 class="cert-title">Cybersecurity Job Simulation</h4>
-              <div class="cert-org">Mastercard — Forage</div>
-              <div class="cert-date">Completed 2025 • Verified Simulation</div>
-            </div>
-          </div>
-
-          <!-- Cert 2: OPSWAT -->
-          <div class="pro-card cert-card">
-            <div class="cert-icon-box">
-              <i class="fa-solid fa-network-wired"></i>
-            </div>
-            <div>
-              <h4 class="cert-title">Critical Infrastructure Protection</h4>
-              <div class="cert-org">OPSWAT Academy</div>
-              <div class="cert-date">Completed 2025 • CIP Foundations</div>
-            </div>
-          </div>
-
-          <!-- Cert 3: TCS iON -->
-          <div class="pro-card cert-card">
-            <div class="cert-icon-box">
-              <i class="fa-solid fa-user-check"></i>
-            </div>
-            <div>
-              <h4 class="cert-title">TCS iON Career Edge — Young Professional</h4>
-              <div class="cert-org">TCS iON</div>
-              <div class="cert-date">Completed 2025 • Professional Skills</div>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Academic Education -->
-        <h3 style="font-family: var(--font-heading); font-size: 1.25rem; font-weight: 700; color: var(--text-primary); margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.6rem;">
-          <i class="fa-solid fa-university" style="color: #38bdf8;"></i> Academic Education
-        </h3>
-
-        <div class="cert-grid">
-          <!-- Degree -->
-          <div class="pro-card cert-card">
-            <div class="cert-icon-box" style="color: #38bdf8; background: rgba(56, 189, 248, 0.1); border-color: rgba(56, 189, 248, 0.25);">
-              <i class="fa-solid fa-user-graduate"></i>
-            </div>
-            <div>
-              <h4 class="cert-title">B.Tech — Computer Science &amp; Cyber Security</h4>
-              <div class="cert-org">University College of Engineering, Thodupuzha, Kerala</div>
-              <div class="cert-date">Nov 2022 – May 2026</div>
-              <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 0.4rem;">
-                Core coursework: Data Structures, Operating Systems, Computer Networks, Database Management, Network Security &amp; Cryptography.
-              </p>
-            </div>
-          </div>
-
-          <!-- School -->
-          <div class="pro-card cert-card">
-            <div class="cert-icon-box" style="color: #38bdf8; background: rgba(56, 189, 248, 0.1); border-color: rgba(56, 189, 248, 0.25);">
-              <i class="fa-solid fa-school"></i>
-            </div>
-            <div>
-              <h4 class="cert-title">Higher Secondary — Science Stream</h4>
-              <div class="cert-org">CHSS, Pothukal, Kerala</div>
-              <div class="cert-date">Aug 2020 – Apr 2022</div>
-              <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 0.4rem;">
-                Core subjects: Mathematics, Physics, Chemistry, and Computer Science.
-              </p>
+              </article>
             </div>
           </div>
         </div>
+      </section>
 
-      </div>
-    </section>
-
-    <!-- Contact & Connect Section -->
-    <section id="contact" class="reveal">
-      <div class="container">
-        <div class="section-header">
-          <div class="badge-pill"><i class="fa-solid fa-envelope"></i> Get In Touch</div>
-          <h2 class="section-title">Let's Connect &amp; Collaborate</h2>
-          <p class="section-subtitle">Whether you have an engineering role, internship, technical inquiry, or collaborative project in mind, my inbox is open.</p>
-        </div>
-
-        <div class="contact-grid">
-          
-          <!-- Direct Details -->
-          <div class="pro-card contact-card" style="display: flex; flex-direction: column; justify-content: space-between;">
-            <div>
-              <h3 style="font-family: var(--font-heading); font-size: 1.35rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.6rem;">
-                Direct Contact Information
-              </h3>
-              <p style="color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1.8rem;">
-                Feel free to copy my direct contact details or connect with me through professional platforms.
-              </p>
-
-              <!-- Email Tile -->
-              <div class="contact-tile">
-                <div class="contact-tile-left">
-                  <i class="fa-solid fa-envelope contact-icon"></i>
-                  <div>
-                    <div class="contact-meta-label">Direct Email</div>
-                    <a href="mailto:jaslinvp2004@gmail.com" class="contact-meta-val">jaslinvp2004@gmail.com</a>
-                  </div>
-                </div>
-                <button class="copy-chip" onclick="copyToClipboard('jaslinvp2004@gmail.com', 'Email address')">
-                  <i class="fa-regular fa-copy"></i> Copy
-                </button>
-              </div>
-
-              <!-- Phone Tile -->
-              <div class="contact-tile">
-                <div class="contact-tile-left">
-                  <i class="fa-solid fa-phone contact-icon"></i>
-                  <div>
-                    <div class="contact-meta-label">Phone &amp; WhatsApp</div>
-                    <a href="tel:+919605983265" class="contact-meta-val">+91 96059 83265</a>
-                  </div>
-                </div>
-                <button class="copy-chip" onclick="copyToClipboard('+919605983265', 'Phone number')">
-                  <i class="fa-regular fa-copy"></i> Copy
-                </button>
-              </div>
-
-              <!-- Location Tile -->
-              <div class="contact-tile">
-                <div class="contact-tile-left">
-                  <i class="fa-solid fa-location-dot contact-icon"></i>
-                  <div>
-                    <div class="contact-meta-label">Current Base</div>
-                    <div class="contact-meta-val">Malappuram, Kerala, India</div>
-                  </div>
-                </div>
+      <!-- Ready To Connect Contact Section -->
+      <section id="contact" class="grow-section">
+        <div class="container">
+          <div class="grow-headline" data-reveal>
+            <div class="grow-row-top">
+              <h2 class="grow-display">Ready To</h2>
+              <div class="talk-card">
+                <p class="talk-card__title">Let's Connect</p>
+                <p class="talk-card__copy">jaslinvp2004@gmail.com · +91 96059 83265 · Malappuram, Kerala</p>
               </div>
             </div>
-
-            <!-- Social Buttons -->
-            <div style="margin-top: 1.8rem;">
-              <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); font-weight: 600; display: block; margin-bottom: 0.8rem;">
-                Professional Networks
-              </span>
-              <div style="display: flex; gap: 0.8rem;">
-                <a href="https://linkedin.com/in/jaslin-varghese" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="padding: 0.6rem 1.1rem; font-size: 0.88rem;">
-                  <i class="fa-brands fa-linkedin"></i> LinkedIn
-                </a>
-                <a href="https://github.com/Jaslin00" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="padding: 0.6rem 1.1rem; font-size: 0.88rem;">
-                  <i class="fa-brands fa-github"></i> GitHub
-                </a>
-              </div>
+            <div class="grow-row-bottom">
+              <span class="grow-display" aria-hidden="true">Build</span>
+              <p class="grow-sub"><span>&amp;</span> Secure Your<br />Next Project?</p>
             </div>
           </div>
 
-          <!-- Contact Message Form -->
-          <div class="pro-card contact-card">
-            <h3 style="font-family: var(--font-heading); font-size: 1.35rem; font-weight: 700; color: var(--text-primary); margin-bottom: 1.25rem;">
-              Send a Message
-            </h3>
-
-            <form id="contactForm">
-              <div class="form-field">
-                <label for="senderName" class="form-label">Your Name / Organization *</label>
-                <input type="text" id="senderName" class="form-control" placeholder="e.g. Sarah Jenkins / Engineering Recruiter" required>
+          <form class="grow-form" id="grow-form" data-reveal data-delay="1">
+            <div class="field">
+              <label for="your-name">Your Name*</label>
+              <div class="field-control">
+                <input id="your-name" name="name" type="text" placeholder="Recruiter or Team Lead" required />
               </div>
+            </div>
 
-              <div class="form-field">
-                <label for="senderEmail" class="form-label">Your Email *</label>
-                <input type="email" id="senderEmail" class="form-control" placeholder="sarah@company.com" required>
+            <div class="field">
+              <label for="your-number">Your Number*</label>
+              <div class="field-control">
+                <input id="your-number" name="number" type="tel" placeholder="+91 96059 83265" required />
               </div>
+            </div>
 
-              <div class="form-field">
-                <label for="emailSubject" class="form-label">Subject</label>
-                <input type="text" id="emailSubject" class="form-control" value="Engineering Opportunity - Jaslin Varghese">
+            <div class="field">
+              <label for="your-email">Your Email*</label>
+              <div class="field-control">
+                <input id="your-email" name="email" type="email" placeholder="jaslinvp2004@gmail.com" required />
               </div>
+            </div>
 
-              <div class="form-field">
-                <label for="emailMessage" class="form-label">Message *</label>
-                <textarea id="emailMessage" class="form-control" placeholder="Hello Jaslin, we came across your engineering portfolio and would like to connect regarding..." required></textarea>
+            <div class="field">
+              <label for="opportunity-type">Opportunity Type</label>
+              <div class="field-control">
+                <select id="opportunity-type" name="opportunityType">
+                  <option value="Full-time Graduate Role">Full-time Graduate Role</option>
+                  <option value="Cyber Security Analyst / Intern">Cyber Security Analyst / Intern</option>
+                  <option value="Python / AI Developer">Python / AI Developer</option>
+                  <option value="Freelance / Collaboration">Freelance / Collaboration</option>
+                </select>
+                <svg class="field-chevron" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
               </div>
+            </div>
 
-              <button type="submit" class="btn btn-primary" style="width: 100%;">
-                <i class="fa-solid fa-paper-plane"></i> Send Direct Email
+            <div class="field">
+              <label for="focus-area">Primary Focus Area</label>
+              <div class="field-control">
+                <select id="focus-area" name="focusArea">
+                  <option value="Cyber Security & Pentesting">Cyber Security &amp; Pentesting</option>
+                  <option value="Python, FastAPI & AI/ML">Python, FastAPI &amp; AI/ML</option>
+                  <option value="Full-Stack Web Development">Full-Stack Web Development</option>
+                  <option value="Flutter Mobile UI">Flutter Mobile UI</option>
+                </select>
+                <svg class="field-chevron" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="work-mode">Preferred Work Mode</label>
+              <div class="field-control">
+                <select id="work-mode" name="workMode">
+                  <option value="On-site / Hybrid (Kerala or India)">On-site / Hybrid (Kerala / India)</option>
+                  <option value="Remote">Remote</option>
+                  <option value="Relocation Open">Open to Relocation</option>
+                </select>
+                <svg class="field-chevron" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="preferred-lang">Communication Language</label>
+              <div class="field-control">
+                <select id="preferred-lang" name="language">
+                  <option value="English (Professional)">English (Professional)</option>
+                  <option value="Malayalam (Native)">Malayalam (Native)</option>
+                  <option value="Hindi (Basic)">Hindi (Basic)</option>
+                  <option value="Tamil (Elementary)">Tamil (Elementary)</option>
+                </select>
+                <svg class="field-chevron" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="connect-channel">Direct Profile Channel</label>
+              <div class="field-control">
+                <select id="connect-channel" name="channel">
+                  <option value="Email (jaslinvp2004@gmail.com)">Email (jaslinvp2004@gmail.com)</option>
+                  <option value="LinkedIn (in/jaslin-varghese)">LinkedIn (in/jaslin-varghese)</option>
+                  <option value="GitHub (github.com/Jaslin00)">GitHub (github.com/Jaslin00)</option>
+                </select>
+                <svg class="field-chevron" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="grow-actions">
+              <p class="grow-status" id="grow-status" role="status" aria-live="polite"></p>
+              <button type="submit" class="pill-btn pill-btn--accent">
+                <span>Send Message</span>
+                <span class="pill-btn__icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                    <path d="M3 8H13M13 8L8.5 3.5M13 8L8.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
               </button>
-            </form>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- Stats Section -->
+      <section id="stats" class="stats-section" aria-label="Resume impact metrics">
+        <div class="container">
+          <div class="stats-grid" data-reveal>
+            <div class="stat-item">
+              <div class="stat-value">100<span class="stat-unit">+</span></div>
+              <p class="stat-caption">Students led across 10+ technical workshops &amp; events as Campus Co-Lead at MuLearn</p>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value">40<span class="stat-unit">%</span></div>
+              <p class="stat-caption">Growth in active chapter participation achieved within 8 months of peer mentoring</p>
+            </div>
           </div>
-
         </div>
-      </div>
-    </section>
+      </section>
 
-  </main>
+      <!-- Two-Line Person Spotlight Section -->
+      <section id="spotlight" class="spotlight-section" aria-label="Jaslin Varghese Spotlight">
+        <div class="container">
+          <div class="spotlight-stage" data-reveal>
+            <div class="spotlight-meta">
+              <p class="spotlight-since">B.Tech 2022–2026</p>
+              <p class="spotlight-bio">Computer Science &amp; Cyber Security graduate from University College of Engineering, Thodupuzha.</p>
+            </div>
 
-  <!-- Footer -->
-  <footer>
-    <div class="container footer-inner">
-      <div class="logo">
-        <div class="logo-symbol">JV</div>
-        <span>Jaslin Varghese</span>
-      </div>
+            <div class="spotlight-names">
+              <span class="spotlight-name spotlight-name--top">Jaslin</span>
+              <span class="spotlight-name spotlight-name--bottom">Varghese</span>
+            </div>
 
-      <div style="display: flex; gap: 0.8rem;">
-        <a href="https://github.com/Jaslin00" target="_blank" rel="noopener noreferrer" class="social-btn" title="GitHub">
-          <i class="fa-brands fa-github"></i>
-        </a>
-        <a href="https://linkedin.com/in/jaslin-varghese" target="_blank" rel="noopener noreferrer" class="social-btn" title="LinkedIn">
-          <i class="fa-brands fa-linkedin-in"></i>
-        </a>
-        <a href="mailto:jaslinvp2004@gmail.com" class="social-btn" title="Email">
-          <i class="fa-solid fa-envelope"></i>
-        </a>
-        <a href="tel:+919605983265" class="social-btn" title="Phone">
-          <i class="fa-solid fa-phone"></i>
-        </a>
-      </div>
-
-      <p class="footer-copy">
-        &copy; 2026 Jaslin Varghese • Computer Science &amp; Cyber Security Engineer. Built with modern web standards.
-      </p>
-    </div>
-  </footer>
-
-  <!-- Scroll To Top Button -->
-  <button id="scrollTopBtn" class="scroll-top" title="Back to top">
-    <i class="fa-solid fa-arrow-up"></i>
-  </button>
-
-  <!-- Toast Notification Container -->
-  <div class="toast-container"></div>
-
-  <!-- Architecture Specs Modal -->
-  <div class="modal-backdrop" id="runSpecsModal" onclick="closeRunModal(event)">
-    <div class="modal-box" onclick="event.stopPropagation()">
-      <div class="modal-head">
-        <div class="modal-title-text" id="modalTitle">
-          <i class="fa-solid fa-server" style="color: #38bdf8;"></i> Architecture &amp; Execution Specs
+            <div class="spotlight-center">
+              <span class="spotlight-tag">
+                <span class="spotlight-tag__plus" aria-hidden="true">+</span>
+                <span>Cyber Security</span>
+              </span>
+              <div class="spotlight-frame">
+                <img src="frames/ezgif-frame-060.jpg" alt="Jaslin Varghese portrait" />
+              </div>
+              <span class="spotlight-tag">
+                <span class="spotlight-tag__plus" aria-hidden="true">+</span>
+                <span>Software Dev</span>
+              </span>
+            </div>
+          </div>
         </div>
-        <button class="modal-dismiss-btn" onclick="closeRunModal()" aria-label="Close modal">
-          <i class="fa-solid fa-xmark"></i>
-        </button>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <a href="#home" class="brand">Jaslin Varghese</a>
+          <span class="footer-copy">© 2026 Jaslin Varghese · Malappuram, Kerala.</span>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="#workflow">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="https://github.com/Jaslin00" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/jaslin-varghese" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="#home">Back to top ↑</a></li>
+        </ul>
       </div>
-      <div class="modal-content-area" id="modalBody">
-        <!-- Injected via JavaScript -->
-      </div>
-    </div>
+    </footer>
   </div>
 
-  <!-- Main JavaScript -->
-  <script src="assets/js/main.js"></script>
+  <script>
+    (() => {
+      const FRAME_COUNT = 240;
+      const SMOOTHING_SPEED = 9.5;
+      const MAX_CONCURRENT_LOADS = 8;
+
+      const canvas = document.getElementById("stage");
+      const ctx = canvas.getContext("2d", { alpha: false, desynchronized: true });
+
+      const frames = new Array(FRAME_COUNT);
+      const loaded = new Uint8Array(FRAME_COUNT);
+
+      let width = 0;
+      let height = 0;
+      let dpr = 1;
+
+      let targetProgress = 0;
+      let currentProgress = 0;
+      let lastDrawnFrame = -1;
+      let forceRedraw = true;
+      let rafId = 0;
+      let lastTime = 0;
+
+      function frameSrc(index) {
+        const num = String(index + 1).padStart(3, "0");
+        return `frames/ezgif-frame-${num}.jpg`;
+      }
+
+      const footer = document.querySelector(".site-footer");
+
+      function getScrollProgress() {
+        const docEnd = footer
+          ? Math.min(document.documentElement.scrollHeight, footer.offsetTop + footer.offsetHeight)
+          : document.documentElement.scrollHeight;
+        const maxScroll = docEnd - window.innerHeight;
+        if (maxScroll <= 0) return 0;
+        return Math.min(1, Math.max(0, window.scrollY / maxScroll));
+      }
+
+      function resize() {
+        dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = Math.max(1, Math.round(width * dpr));
+        canvas.height = Math.max(1, Math.round(height * dpr));
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        ctx.imageSmoothingEnabled = true;
+        ctx.imageSmoothingQuality = "high";
+        targetProgress = getScrollProgress();
+        forceRedraw = true;
+        scheduleLoop();
+      }
+
+      function findNearestLoaded(index) {
+        if (loaded[index]) return index;
+        for (let offset = 1; offset < FRAME_COUNT; offset++) {
+          const left = index - offset;
+          if (left >= 0 && loaded[left]) return left;
+          const right = index + offset;
+          if (right < FRAME_COUNT && loaded[right]) return right;
+        }
+        return -1;
+      }
+
+      function drawImageCover(img, alpha) {
+        const iw = img.naturalWidth;
+        const ih = img.naturalHeight;
+        if (!iw || !ih) return;
+
+        const scale = Math.max(width / iw, height / ih);
+        const dw = iw * scale;
+        const dh = ih * scale;
+        const dx = (width - dw) * 0.5;
+        const dy = (height - dh) * 0.5;
+
+        ctx.globalAlpha = alpha;
+        ctx.drawImage(img, dx, dy, dw, dh);
+      }
+
+      function render(exactFrame) {
+        const baseIdx = Math.floor(exactFrame);
+        const nextIdx = Math.min(baseIdx + 1, FRAME_COUNT - 1);
+        const frac = exactFrame - baseIdx;
+
+        const primaryIdx = findNearestLoaded(baseIdx);
+        if (primaryIdx === -1) return;
+
+        ctx.globalAlpha = 1;
+        ctx.fillStyle = "#080105";
+        ctx.fillRect(0, 0, width, height);
+
+        drawImageCover(frames[primaryIdx], 1);
+
+        if (
+          primaryIdx === baseIdx &&
+          nextIdx !== baseIdx &&
+          loaded[nextIdx] &&
+          frac > 0.002 &&
+          frac < 0.998
+        ) {
+          drawImageCover(frames[nextIdx], frac);
+        }
+
+        ctx.globalAlpha = 1;
+        lastDrawnFrame = exactFrame;
+        forceRedraw = false;
+      }
+
+      function tick(now) {
+        rafId = 0;
+        if (!lastTime) lastTime = now;
+        const dt = Math.min((now - lastTime) / 1000, 0.05);
+        lastTime = now;
+
+        const diff = targetProgress - currentProgress;
+        if (Math.abs(diff) <= 0.00005) {
+          currentProgress = targetProgress;
+        } else {
+          const blend = 1 - Math.exp(-SMOOTHING_SPEED * dt);
+          currentProgress += diff * blend;
+        }
+
+        const exactFrame = currentProgress * (FRAME_COUNT - 1);
+        if (forceRedraw || Math.abs(exactFrame - lastDrawnFrame) > 0.0005) {
+          render(exactFrame);
+        }
+
+        if (currentProgress !== targetProgress || forceRedraw) {
+          rafId = requestAnimationFrame(tick);
+        } else {
+          lastTime = 0;
+        }
+      }
+
+      function scheduleLoop() {
+        if (!rafId) {
+          lastTime = 0;
+          rafId = requestAnimationFrame(tick);
+        }
+      }
+
+      function onScroll() {
+        targetProgress = getScrollProgress();
+        scheduleLoop();
+      }
+
+      function loadFrame(index) {
+        return new Promise((resolve) => {
+          const img = new Image();
+          img.decoding = "async";
+          img.src = frameSrc(index);
+
+          const markReady = () => {
+            frames[index] = img;
+            loaded[index] = 1;
+
+            const activeFrame = currentProgress * (FRAME_COUNT - 1);
+            if (Math.abs(activeFrame - index) < 2 || lastDrawnFrame === -1) {
+              forceRedraw = true;
+              scheduleLoop();
+            }
+            resolve();
+          };
+
+          img.onload = () => {
+            if (typeof img.decode === "function") {
+              img.decode().then(markReady, markReady);
+            } else {
+              markReady();
+            }
+          };
+
+          img.onerror = () => resolve();
+        });
+      }
+
+      function buildPriorityQueue() {
+        const order = [];
+        const seen = new Uint8Array(FRAME_COUNT);
+        const strides = [16, 4, 1];
+
+        for (const stride of strides) {
+          for (let i = 0; i < FRAME_COUNT; i += stride) {
+            if (!seen[i]) {
+              seen[i] = 1;
+              order.push(i);
+            }
+          }
+        }
+        return order;
+      }
+
+      async function preloadFrames() {
+        await loadFrame(0);
+
+        const queue = buildPriorityQueue().filter((i) => i !== 0);
+        let cursor = 0;
+
+        async function worker() {
+          while (cursor < queue.length) {
+            const idx = queue[cursor++];
+            await loadFrame(idx);
+          }
+        }
+
+        const workers = Array.from({ length: MAX_CONCURRENT_LOADS }, worker);
+        await Promise.all(workers);
+      }
+
+      // Scroll-triggered section entrance reveals
+      const revealEls = document.querySelectorAll("[data-reveal]");
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+              }
+            }
+          },
+          { threshold: 0.08, rootMargin: "0px 0px -40px 0px" }
+        );
+
+        revealEls.forEach((el) => observer.observe(el));
+      } else {
+        revealEls.forEach((el) => el.classList.add("is-visible"));
+      }
+
+      const growForm = document.getElementById("grow-form");
+      const growStatus = document.getElementById("grow-status");
+      if (growForm && growStatus) {
+        growForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const nameInput = document.getElementById("your-name");
+          const name = nameInput && nameInput.value.trim() ? nameInput.value.trim() : "there";
+          growStatus.textContent = `Thanks, ${name} — your inquiry has been received.`;
+          growForm.reset();
+        });
+      }
+
+      targetProgress = getScrollProgress();
+      currentProgress = targetProgress;
+
+      window.addEventListener("scroll", onScroll, { passive: true });
+      window.addEventListener("resize", resize, { passive: true });
+      window.addEventListener("load", onScroll, { passive: true });
+
+      resize();
+      preloadFrames();
+
+      // Animated Cover Page Controller
+      const coverGate = document.getElementById("cover-gate");
+      const coverCanvas = document.getElementById("cover-canvas");
+
+      if (coverGate && window.location.hash) {
+        coverGate.hidden = true;
+        coverGate.setAttribute("aria-hidden", "true");
+        document.documentElement.classList.remove("cover-locked");
+      } else if (coverGate && coverCanvas) {
+        const cCtx = coverCanvas.getContext("2d");
+        const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+        const tau = Math.PI * 2;
+        const strands = Array.from({ length: 42 }, (_, s) =>
+          Array.from({ length: 168 }, (_, step) => {
+            const t = (tau * step) / 167;
+            const phase = (tau * s) / 42;
+            const r = 0.98 + 0.42 * Math.cos(3 * t) + 0.17 * Math.cos(phase);
+            return [
+              r * Math.cos(2 * t),
+              r * Math.sin(2 * t),
+              0.48 * Math.sin(3 * t) + 0.17 * Math.sin(phase),
+            ];
+          })
+        );
+
+        let cRaf = 0;
+        let cw = 0;
+        let ch = 0;
+        let cGrad;
+        let cStart = 0;
+        let cAngle = 0;
+        let cTarget = 0;
+        let closed = false;
+
+        function drawCover(yaw) {
+          if (!cCtx || !cw || !ch) return;
+          const scale = Math.min(cw / 4.2, ch / 3.9);
+          const sin = Math.sin(yaw);
+          const cos = Math.cos(yaw);
+          const tilt = 0.56;
+
+          cCtx.clearRect(0, 0, cw, ch);
+          cCtx.strokeStyle = cGrad;
+
+          for (let s = 0; s < strands.length; s++) {
+            const path = strands[s];
+            cCtx.globalAlpha = s % 7 === 0 ? 0.85 : 0.24 + (0.22 * s) / strands.length;
+            cCtx.lineWidth = s % 7 === 0 ? 1.25 : 0.72;
+            cCtx.beginPath();
+
+            for (let p = 0; p < path.length; p++) {
+              const [x, y, z] = path[p];
+              const depth = z * cos - x * sin;
+              const tx = x * cos + z * sin;
+              const ty = y * Math.cos(tilt) - depth * Math.sin(tilt);
+              const persp = 4.5 / (4.5 - depth - y * 0.24);
+              const px = cw * 0.5 + tx * scale * persp;
+              const py = ch * 0.5 + ty * scale * persp;
+              if (p === 0) cCtx.moveTo(px, py);
+              else cCtx.lineTo(px, py);
+            }
+            cCtx.stroke();
+          }
+          cCtx.globalAlpha = 1;
+        }
+
+        function tickCover(now) {
+          cRaf = 0;
+          if (closed) return;
+          if (!cStart) cStart = now;
+          const elapsed = (now - cStart) / 1000;
+          cAngle += (cTarget - cAngle) * 0.06;
+          drawCover(0.35 + elapsed * 0.28 + cAngle);
+          if (!reducedMotion.matches) {
+            cRaf = requestAnimationFrame(tickCover);
+          }
+        }
+
+        function resizeCover() {
+          if (!cCtx || closed) return;
+          const rect = coverCanvas.getBoundingClientRect();
+          cw = rect.width;
+          ch = rect.height;
+          const ratio = Math.min(window.devicePixelRatio || 1, 2);
+          coverCanvas.width = Math.max(1, Math.round(cw * ratio));
+          coverCanvas.height = Math.max(1, Math.round(ch * ratio));
+          cCtx.setTransform(ratio, 0, 0, ratio, 0, 0);
+          cGrad = cCtx.createLinearGradient(cw * 0.14, ch * 0.8, cw * 0.86, ch * 0.2);
+          cGrad.addColorStop(0, "#7a1428");
+          cGrad.addColorStop(0.38, "#ff551a");
+          cGrad.addColorStop(0.72, "#ffb399");
+          cGrad.addColorStop(1, "#ffffff");
+          drawCover(0.35 + cAngle);
+        }
+
+        function onCoverMove(e) {
+          if (e.pointerType !== "mouse" || reducedMotion.matches) return;
+          cTarget = (e.clientX / window.innerWidth - 0.5) * 0.65;
+        }
+
+        function openPortfolio() {
+          if (closed) return;
+          closed = true;
+          cancelAnimationFrame(cRaf);
+          window.removeEventListener("resize", resizeCover);
+          coverGate.removeEventListener("pointermove", onCoverMove);
+          document.documentElement.classList.remove("cover-locked");
+          coverGate.classList.add("is-leaving");
+          resize();
+
+          const finish = () => {
+            coverGate.hidden = true;
+            coverGate.setAttribute("aria-hidden", "true");
+          };
+          coverGate.addEventListener("transitionend", finish, { once: true });
+          setTimeout(finish, 700);
+        }
+
+        window.addEventListener("resize", resizeCover, { passive: true });
+        coverGate.addEventListener("pointermove", onCoverMove, { passive: true });
+        coverGate.addEventListener("click", openPortfolio);
+        coverGate.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            openPortfolio();
+          }
+        });
+
+        resizeCover();
+        if (!reducedMotion.matches) {
+          cRaf = requestAnimationFrame(tickCover);
+        }
+      }
+    })();
+  </script>
 </body>
 </html>

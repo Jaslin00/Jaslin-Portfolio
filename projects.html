@@ -179,6 +179,25 @@
       transform: translateX(2px);
     }
 
+    .pill-btn--download:hover .pill-btn__icon {
+      transform: translateY(2px);
+    }
+
+    .pill-btn--glass {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+    }
+
+    .pill-btn--glass:hover {
+      border-color: rgba(255, 255, 255, 0.5);
+    }
+
+    .pill-btn--glass .pill-btn__icon {
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+    }
+
     .pill-btn--light .pill-btn__icon {
       background: var(--accent);
       color: #ffffff;
@@ -603,6 +622,165 @@
     [data-delay="1"] { transition-delay: 0.08s; }
     [data-delay="2"] { transition-delay: 0.16s; }
     [data-delay="3"] { transition-delay: 0.24s; }
+
+    /* Fluid Laptop, Tablet & Mobile Responsiveness */
+    @media (max-width: 960px) {
+      .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px 24px;
+      }
+
+      .scope-layout {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .projects-intro {
+        padding: 32px 0 48px;
+      }
+
+      .intro-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .intro-title {
+        font-size: clamp(2.2rem, 9.2vw, 3.6rem);
+      }
+
+      .intro-sub {
+        justify-self: start;
+        max-width: 100%;
+        font-size: clamp(0.92rem, 2.5vw, 1.06rem);
+      }
+
+      .intro-metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px 20px;
+        margin-top: 32px;
+      }
+
+      .metric-num {
+        font-size: 0.78rem;
+      }
+
+      .metric-label {
+        font-size: 0.92rem;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container {
+        padding: 0 18px;
+      }
+
+      .site-header {
+        padding: 14px 0;
+      }
+
+      .header-inner {
+        flex-wrap: wrap;
+        gap: 10px 16px;
+      }
+
+      .nav-links a {
+        font-size: 0.84rem;
+      }
+
+      .pill-btn:not(.pill-btn--outline) {
+        font-size: 0.82rem;
+        padding: 5px 5px 5px 14px;
+        gap: 10px;
+      }
+
+      .pill-btn--outline {
+        font-size: 0.82rem;
+      }
+
+      .pill-btn__icon {
+        width: 28px;
+        height: 28px;
+      }
+
+      .archive-section {
+        padding: 48px 0 60px;
+      }
+
+      .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+
+      .project-thumb {
+        aspect-ratio: 16 / 11;
+        border-radius: 16px;
+      }
+
+      .project-index,
+      .project-year {
+        font-size: 0.82rem;
+      }
+
+      .project-name {
+        font-size: 1.18rem;
+      }
+
+      .project-scope {
+        font-size: 0.82rem;
+      }
+
+      .project-summary {
+        font-size: 0.92rem;
+      }
+
+      .project-more {
+        font-size: 0.88rem;
+      }
+
+      .scope-eyebrow {
+        font-size: 0.88rem;
+      }
+
+      .scope-title {
+        font-size: clamp(1.8rem, 7vw, 2.4rem);
+      }
+
+      .scope-row {
+        grid-template-columns: 32px 1fr;
+        gap: 6px 12px;
+        padding: 18px 0;
+      }
+
+      .scope-num {
+        font-size: 0.78rem;
+      }
+
+      .scope-name {
+        font-size: 1rem;
+      }
+
+      .scope-detail {
+        grid-column: 2;
+        font-size: 0.9rem;
+      }
+
+      .next-section {
+        padding: 56px 0;
+      }
+
+      .next-title {
+        font-size: clamp(2rem, 8.5vw, 3rem);
+      }
+    }
+
+    @media (max-width: 420px) {
+      .intro-metrics {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+    }
   </style>
 </head>
 <body>
@@ -779,6 +957,14 @@
                 </svg>
               </span>
             </a>
+            <a href="assets/Jaslin-Varghese-Resume.pdf" download="Jaslin-Varghese-Resume.pdf" class="pill-btn pill-btn--glass pill-btn--download">
+              <span>Download Resume</span>
+              <span class="pill-btn__icon" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                  <path d="M8 2.5V10.5M8 10.5L4.5 7M8 10.5L11.5 7M3 13.5H13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </a>
             <a href="index.html" class="pill-btn pill-btn--outline">Back to Overview</a>
           </div>
         </div>
@@ -798,6 +984,7 @@
         <li><a href="projects.html">Projects</a></li>
         <li><a href="index.html#workflow">Experience</a></li>
         <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="assets/Jaslin-Varghese-Resume.pdf" download="Jaslin-Varghese-Resume.pdf">Resume</a></li>
         <li><a href="https://github.com/Jaslin00" target="_blank" rel="noopener noreferrer">GitHub</a></li>
         <li><a href="https://www.linkedin.com/in/jaslin-varghese" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
         <li><a href="#top">Back to top ↑</a></li>

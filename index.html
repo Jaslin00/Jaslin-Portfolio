@@ -675,6 +675,46 @@
       margin-top: 6px;
     }
 
+    .cert-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .cert-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      color: var(--text);
+      font-size: 0.78rem;
+      font-weight: 500;
+      text-decoration: none;
+      text-shadow: none;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, background 0.25s ease;
+    }
+
+    .cert-chip:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      background: rgba(255, 85, 26, 0.14);
+    }
+
+    .cert-chip__badge {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
     /* Color Palette Section */
     .palette-title {
       max-width: 780px;
@@ -2098,8 +2138,19 @@
 
           <p class="wf-footnote" data-reveal data-delay="2">
             <span class="eyebrow-pill__dot" aria-hidden="true"></span>
-            <span>Certified in Python for Data Science &amp; AI (IBM, 2026), Cybersecurity Job Simulation (Forage &amp; Mastercard, 2025), Critical Infrastructure Protection (OPSWAT, 2025), and TCS iON Career Edge (2025).</span>
+            <span>Certified in Python Project for Data Science (IBM / Coursera, Dec 2026), Python for Data Science &amp; AI (IBM, 2026), Cybersecurity Job Simulation (Forage &amp; Mastercard, 2025), Critical Infrastructure Protection (OPSWAT, 2025), and TCS iON Career Edge (2025).</span>
           </p>
+
+          <div class="cert-actions" data-reveal data-delay="2">
+            <a href="assets/IBM-Python-Project-Data-Science-Certificate.pdf" target="_blank" rel="noopener noreferrer" class="cert-chip">
+              <span class="cert-chip__badge">IBM · Coursera</span>
+              <span>Python Project for Data Science (PDF) ↗</span>
+            </a>
+            <a href="https://coursera.org/verify/0RQNP8I0HPPM" target="_blank" rel="noopener noreferrer" class="cert-chip">
+              <span class="cert-chip__badge">Verify</span>
+              <span>Coursera Credential ↗</span>
+            </a>
+          </div>
         </div>
       </section>
 

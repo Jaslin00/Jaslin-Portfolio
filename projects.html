@@ -523,6 +523,48 @@
       color: var(--text-soft);
     }
 
+    .scope-detail-col {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .cert-actions {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .cert-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      font-size: 0.76rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, background 0.25s ease;
+    }
+
+    .cert-chip:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      background: rgba(255, 85, 26, 0.14);
+    }
+
+    .cert-chip__badge {
+      font-size: 0.66rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
     /* Section 4: Next Project CTA */
     .next-section {
       padding: clamp(76px, 12vh, 132px) 0;
@@ -761,8 +803,12 @@
         font-size: 1rem;
       }
 
-      .scope-detail {
+      .scope-detail,
+      .scope-detail-col {
         grid-column: 2;
+      }
+
+      .scope-detail {
         font-size: 0.9rem;
       }
 
@@ -834,7 +880,7 @@
           </div>
           <div class="metric-item">
             <span class="metric-num">#04</span>
-            <span class="metric-label">4 Verified Certifications</span>
+            <span class="metric-label">5 Verified Certifications</span>
           </div>
         </div>
       </div>
@@ -924,7 +970,19 @@
           <div class="scope-row">
             <span class="scope-num">03</span>
             <h3 class="scope-name">Verified Certifications</h3>
-            <p class="scope-detail">IBM Python for Data Science &amp; AI (2026) · Forage &amp; Mastercard Cybersecurity Job Simulation (2025) · OPSWAT CIP (2025) · TCS iON Career Edge (2025).</p>
+            <div class="scope-detail-col">
+              <p class="scope-detail">IBM &amp; Coursera Python Project for Data Science (Dec 2026) · IBM Python for Data Science &amp; AI (2026) · Forage &amp; Mastercard Cybersecurity Job Simulation (2025) · OPSWAT CIP (2025) · TCS iON Career Edge (2025).</p>
+              <div class="cert-actions">
+                <a href="assets/IBM-Python-Project-Data-Science-Certificate.pdf" target="_blank" rel="noopener noreferrer" class="cert-chip">
+                  <span class="cert-chip__badge">PDF</span>
+                  <span>Python Project for Data Science ↗</span>
+                </a>
+                <a href="https://coursera.org/verify/0RQNP8I0HPPM" target="_blank" rel="noopener noreferrer" class="cert-chip">
+                  <span class="cert-chip__badge">Verify</span>
+                  <span>Coursera 0RQNP8I0HPPM ↗</span>
+                </a>
+              </div>
+            </div>
           </div>
           <div class="scope-row">
             <span class="scope-num">04</span>
